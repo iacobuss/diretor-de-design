@@ -45,7 +45,7 @@ para surpreender.
 | "Quero um site / uma marca" (começo) | `briefing` | Público principal, ação única, material real, tom extremo, tipo de negócio, modo |
 | "Me mostra referências", "não sei o que quero" | `referencias` | 6–12 sites reais de galerias, numerados, com print; calibrar |
 | "Quais caminhos?", "cria a identidade visual" | `direcao` | Auditoria da categoria, mundo cultural, 3 direções completas, teste do espelho |
-| Logo, nome, identidade, manual | `marca` | Estratégia em 1 frase, precisa de símbolo?, 5 métodos, testes do sinal, aplicado em contexto |
+| Logo, nome, identidade, manual | `marca` | Estratégia em 1 frase, precisa de símbolo?, 7 métodos, 9 testes do sinal (16 px obrigatório), aplicado em contexto |
 | Página, site, landing, portfólio, loja | `pagina` | Estrutura pelo tipo de negócio, primeira tela antes do resto, piso técnico, tokens |
 | Animação, rolagem, 3D, transição | `movimento` | Tese (um momento), 6 perguntas, tempos e curvas, tecnologia certa, movimento reduzido |
 | Vídeo, reel, vinheta, motion | `video` | Roteiro → quadros → animação; Remotion/HyperFrames ou IA; licenças |

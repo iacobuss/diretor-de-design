@@ -64,9 +64,18 @@ docs/pesquisa/     o estudo que deu origem a tudo: skills, mestres e tecnologia 
 
 ## Princípios em uma linha cada
 
-Uma ideia por trabalho · conhecido + uma torção · faça o zague da categoria · uma assinatura, o resto quieto ·
-o tipo de negócio decide · o conteúdo é a imagem · pico e fim · movimento a serviço da leitura · teste do espelho ·
-apresentar em contexto · o 1% a mais · nada inventado.
+- Uma ideia por trabalho.
+- Conhecido + uma torção.
+- Faça o zague da categoria.
+- Uma assinatura; o resto quieto.
+- O tipo de negócio decide a primeira tela.
+- O conteúdo é a imagem.
+- Pico e fim.
+- Movimento a serviço da leitura.
+- Teste do espelho.
+- Apresentar em contexto.
+- O 1% a mais.
+- Nada inventado.
 
 ## Licença e créditos
 
