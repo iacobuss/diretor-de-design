@@ -1,6 +1,9 @@
 ---
 name: referencias
 description: Pesquisa de referências visuais reais e calibração do gosto do cliente - busca sites, marcas e peças em galerias premiadas, tira prints, monta painel numerado, coleta "gosto / não gosto" e grava a leitura do gosto. Use antes de propor direção, quando o cliente não sabe o que quer, ou quando uma proposta foi recusada.
+license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # Referências e calibração

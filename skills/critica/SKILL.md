@@ -1,6 +1,9 @@
 ---
 name: critica
 description: Crítica de design com a régua de um júri - nota com os pesos do Awwwards, heurísticas de Nielsen, leis de UX, análise de cor e tipo, personas, tiques de IA, piso técnico e passes de polimento até chegar ao nível de premiação. Use para revisar site, página, marca, logo, animação ou vídeo, ou quando perguntarem "o que acha?" ou "está bom?".
+license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # Crítica e polimento
@@ -11,7 +14,7 @@ Critique antes de mostrar ao cliente, não depois.
 ## 1. Como olhar
 
 - Olhe **os prints**, não o código: celular (390 e 360) primeiro, computador (1440) depois. Role a página inteira.
-- Melhor ainda: chame um **crítico novo** (um agente sem o seu contexto) com só os prints e o `PRODUCT.md`. Quem
+- Melhor ainda: chame o agente **`critico`** (sem o seu contexto) com só os prints e o `PRODUCT.md`. Quem
   fez não vê os próprios defeitos.
 - Compare com 2 vencedores reais da mesma categoria (calibração); sem comparação, toda nota infla.
 

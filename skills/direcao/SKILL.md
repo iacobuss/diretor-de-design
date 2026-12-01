@@ -1,6 +1,9 @@
 ---
 name: direcao
 description: Cria direções criativas para um site ou marca - auditoria da categoria, mundo cultural do público, três direções completas e diferentes (nome, ideia, paleta, tipografia, primeira tela, assinatura, risco), manifesto visual e teste do espelho. Use depois do briefing e das referências, ou quando pedirem "caminhos", "conceito" ou "identidade visual".
+license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # Direção criativa

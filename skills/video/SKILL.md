@@ -1,6 +1,9 @@
 ---
 name: video
 description: Direção de vídeo e motion design - roteiro, quadros (storyboard), animação de marca, vinheta de logo, vídeo de produto e reels, feitos com código (Remotion, HyperFrames, GSAP) ou com geração por IA (Veo, Runway, FLUX, Kling), com licenças conferidas. Use para criar vídeo, vinheta, motion, reel, demonstração de site ou animação para redes.
+license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # Vídeo e motion

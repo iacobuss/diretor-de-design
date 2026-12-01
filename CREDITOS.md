@@ -5,6 +5,7 @@ reescritos com palavras nossas. Se você é autor de uma delas e quer outro tipo
 
 ## Skills estudadas
 - **Impeccable**, de Paul Bakaus (Apache 2.0): modos da página, piso de ofício, mundo cultural, comandos de volume.
+- **agent-skills** da Vercel (MIT): estrutura de regras em arquivos com impacto e errado/certo, auditoria em `arquivo:linha`, AGENTS.md.
 - **charles-skills** (MIT): júri com pesos do Awwwards, crítico novo, sinais de acomodação, 6 perguntas de animação, leis de UX, análise de cor.
 - **Hallmark**, de Nutlope (MIT): o piso verificável e o catálogo de estruturas de página.
 - **taste-skill** e **brandkit**, de Leonxlnx (MIT): o tipo de negócio decide; métodos de logo e quadro 3×3.
@@ -14,7 +15,7 @@ reescritos com palavras nossas. Se você é autor de uma delas e quer outro tipo
 ## Pessoas e estúdios (entrevistas e textos públicos)
 Sagi Haviv, Paula Scher, Michael Bierut, Brian Collins, Koto, Jessica Walsh, Marty Neumeier, Locomotive,
 Active Theory, Rauno Freiberg, Anton Repponen, Robin Payot, basement.studio, darkroom.engineering, Lusion,
-Bruno Simon. Fontes e datas em `docs/pesquisa/02-mestres.md`.
+Bruno Simon. Fontes e datas em `docs/pesquisa/02-mestres.md`. Marketing: Eugene Schwartz (níveis de consciência), Marty Neumeier (posicionamento).
 
 ## Tecnologia
 Documentação oficial de GSAP, Motion, Lenis, Three.js, React Three Fiber, Rive, dotLottie, Spline, Remotion,

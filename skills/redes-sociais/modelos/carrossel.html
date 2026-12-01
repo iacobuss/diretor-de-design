@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Modelo de carrossel</title>
+<!-- Modelo de carrossel 4:5 (1080×1350). Troque os tokens pela marca, o texto pelo conteúdo e renderize:
+     node ../scripts/render-criativos.mjs carrossel.html saida/
+     O conteúdo de exemplo é de uma padaria fictícia. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fundo:#F3EBDD; --tinta:#1E1A16; --acento:#E9A23B; --apoio:#6E5F4E;
+  --fonte:"Archivo", system-ui, sans-serif;
+  --margem:96px;
+}
+*{box-sizing:border-box;margin:0}
+body{background:#888;display:grid;gap:40px;padding:40px;justify-content:center;font-family:var(--fonte)}
+[data-lamina]{width:1080px;height:1350px;background:var(--fundo);color:var(--tinta);position:relative;overflow:hidden;
+  padding:var(--margem);display:flex;flex-direction:column}
+.marca{position:absolute;left:var(--margem);bottom:64px;font-weight:800;font-size:30px;letter-spacing:-.01em}
+.pag{position:absolute;right:var(--margem);bottom:64px;font-weight:500;font-size:30px;color:var(--apoio)}
+/* capa: o gancho é a imagem */
+.capa{justify-content:flex-end;padding-bottom:220px}
+.capa h1{font-weight:900;font-size:150px;line-height:.9;letter-spacing:-.035em;position:relative;text-wrap:balance}
+.capa p{font-size:44px;font-weight:500;margin-top:40px;color:var(--apoio);max-width:20ch;position:relative}
+.capa .mancha{position:absolute;right:-140px;top:-140px;width:620px;height:620px;border-radius:50%;background:var(--acento)}
+/* conteúdo: uma ideia por lâmina */
+.conteudo{justify-content:center}
+.conteudo .num{font-weight:900;font-size:220px;line-height:.8;color:var(--acento)}
+.conteudo h2{font-weight:900;font-size:96px;line-height:.95;letter-spacing:-.03em;margin-top:48px;text-wrap:balance}
+.conteudo p{font-size:44px;line-height:1.3;margin-top:36px;max-width:22ch}
+/* chamada */
+.chamada{background:var(--tinta);color:var(--fundo);justify-content:center}
+.chamada h2{font-weight:900;font-size:120px;line-height:.92;letter-spacing:-.035em;text-wrap:balance}
+.chamada p{font-size:46px;margin-top:44px;max-width:20ch}
+.chamada .botao{margin-top:64px;align-self:flex-start;background:var(--acento);color:var(--tinta);font-weight:800;
+  font-size:44px;padding:28px 44px;border-radius:999px}
+.chamada .marca,.chamada .pag{color:var(--fundo)}
+</style>
+</head>
+<body>
+<section data-lamina="01-capa" class="capa">
+  <div class="mancha" aria-hidden="true"></div>
+  <h1>3 sinais de que o pão é de verdade</h1>
+  <p>Arraste e confira na próxima ida à padaria.</p>
+  <span class="marca">Forno da Vila</span><span class="pag">1/5</span>
+</section>
+<section data-lamina="02" class="conteudo">
+  <span class="num">1</span>
+  <h2>A casca canta</h2>
+  <p>Pão de fermentação longa estala quando esfria. Encoste no ouvido.</p>
+  <span class="marca">Forno da Vila</span><span class="pag">2/5</span>
+</section>
+<section data-lamina="03" class="conteudo">
+  <span class="num">2</span>
+  <h2>O miolo tem buracos irregulares</h2>
+  <p>Buraco igualzinho é sinal de fermento químico e pressa.</p>
+  <span class="marca">Forno da Vila</span><span class="pag">3/5</span>
+</section>
+<section data-lamina="04" class="conteudo">
+  <span class="num">3</span>
+  <h2>Dura dois dias sem ficar borrachudo</h2>
+  <p>Sem melhorador, ele endurece, não amolece.</p>
+  <span class="marca">Forno da Vila</span><span class="pag">4/5</span>
+</section>
+<section data-lamina="05-chamada" class="chamada">
+  <h2>Pão saindo às 6h</h2>
+  <p>Separe o seu pelo WhatsApp e retire quentinho.</p>
+  <span class="botao">Link na bio</span>
+  <span class="marca">Forno da Vila</span><span class="pag">5/5</span>
+</section>
+</body>
+</html>

@@ -1,6 +1,9 @@
 ---
 name: briefing
 description: Entrevista de abertura de um projeto de design (site, marca, landing, app) - descobre público, ação, material real, tom, tipo de negócio e modo da página, e grava PRODUCT.md. Use no começo de qualquer projeto visual ou quando o pedido estiver vago.
+license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # Briefing

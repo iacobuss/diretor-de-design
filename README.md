@@ -1,83 +1,99 @@
 # Diretor de design
 
-Um diretor de design para o Claude (e outros agentes) que **age como sócio**: conversa, opina, diz não com motivo,
-calibra o seu gosto com referências reais e conduz o trabalho do briefing até a crítica final, em marca, logo,
-sites, movimento, 3D e vídeo.
+Um diretor de criação para o Claude e outros agentes, que age como **sócio de uma agência de design e marketing**.
+Ele começa pelo público, discute antes de seguir uma linha, monta a estratégia de venda, cria marca e logo,
+dirige sites, movimento, vídeo e posts para Instagram, e critica com a régua de um júri.
 
-Feito a partir do estudo das melhores skills de design públicas (Impeccable, Hallmark, Taste, charles-skills,
-frontend-design e canvas-design da Anthropic, brandkit, Remotion, UI UX Pro Max) e de como trabalham diretores e
-estúdios premiados (Pentagram, Chermayeff & Geismar & Haviv, COLLINS, Koto, &Walsh, Locomotive, Active Theory,
-basement, darkroom, Lusion). Escrito em português do Brasil; responde na língua de quem pedir.
+Nasceu do estudo das melhores skills de design públicas (Impeccable, Hallmark, Taste, charles-skills, as da
+Anthropic e da Vercel, brandkit, Remotion, UI UX Pro Max) e de como trabalham diretores e estúdios premiados
+(Pentagram, Chermayeff & Geismar & Haviv, COLLINS, Koto, &Walsh, Locomotive, Active Theory, basement, darkroom,
+Lusion). Escrito em português do Brasil; responde na língua de quem pedir.
 
-## O que ele faz
+## Por que é diferente
+
+- **O público decide.** Beleza é relativa. Antes de qualquer cor, ele monta o retrato do público (o que consome,
+  acha bonito, confiável e suspeito) e, antes de fechar, testa com 3 a 5 pessoas dele.
+- **Discute, não obedece.** Toda direção vem com o que a sustenta, o argumento contra e uma alternativa.
+- **Design que vende.** Estratégia, oferta, funil e redes sociais fazem parte do trabalho, com venda honesta.
+- **Verificável.** 49 regras com errado e certo, um verificador que aponta `arquivo:linha` e um gancho que confere
+  o código enquanto o agente escreve.
+- **Olho de fora.** Um crítico independente, que não viu o trabalho ser feito, dá nota e veredito.
+
+## O que vem dentro
 
 | Skill | Quando entra |
 |---|---|
-| `diretor-de-design` | Ponto de entrada: postura de sócio, fluxo com portões, roteamento, princípios, tiques de IA, como conversar |
-| `briefing` | Começo de projeto: público, ação única, a "uma ideia", material real, tipo de negócio, modo da página |
-| `referencias` | Pesquisa em galerias premiadas, prints, calibração "gosto / não gosto", mural por direção |
+| `diretor-de-design` | Entrada: postura de sócio, regras de ouro, fluxo com portões, roteamento, princípios, tiques de IA, como conversar |
+| `briefing` | Começo de projeto: retrato do público, ação única, a "uma ideia", tipo de negócio, modo da página |
+| `estrategia` | Posicionamento, oferta em pacotes, mensagem e objeções, funil, canais, metas, plano de 30/90 dias, proposta e venda |
+| `referencias` | Galerias premiadas, prints, calibração "gosto / não gosto" do cliente e do público |
 | `direcao` | Auditoria da categoria, mundo cultural, três direções completas, manifesto visual, tokens |
-| `marca` | Estratégia, nome, logo (7 métodos, 9 testes), sistema de identidade, quadro 3×3, entrega |
+| `marca` | Estratégia, nome, logo (7 métodos, 9 testes), sistema de identidade, quadro 3×3 em contexto |
 | `pagina` | Estrutura pelo tipo de negócio, primeira tela antes, tipo, cor, layout, piso técnico, checagem no navegador |
-| `movimento` | Tese, 6 perguntas, tempos e curvas, padrões, escolha da tecnologia (CSS, GSAP, Motion, Three.js/TSL, Rive...) |
-| `video` | Roteiro, quadros, vídeo com código (Remotion, HyperFrames) ou IA (Veo, Runway, FLUX), som, vinheta de logo |
-| `critica` | Júri com pesos do Awwwards, Nielsen, leis de UX, personas, sinais de acomodação, 9 passes de polimento |
+| `movimento` | Tese, 6 perguntas, tempos e curvas, escolha da tecnologia (CSS, GSAP, Motion, Three.js/TSL, Rive, Lottie) |
+| `video` | Roteiro, quadros, vídeo com código (Remotion, HyperFrames) ou IA, som, vinheta de logo |
+| `redes-sociais` | Perfil, pilares, ganchos, carrossel, Reels, Stories, legendas, calendário, anúncios, criativos em PNG |
+| `critica` | Teste com pessoas do público, júri com pesos do Awwwards, Nielsen, leis de UX, 9 passes de polimento |
+| `auditoria` | Verificador automático + 49 regras, achados em `arquivo:linha` por gravidade |
 
-Fluxo de um projeto novo: **briefing → referências → direção → marca → primeira tela → página e movimento →
-crítica → registro**. Em cada portão você escolhe; o resto ele decide e conta.
+| Agente | Para quê |
+|---|---|
+| `critico` | Olho de fora: nota de júri, palavra provável do público, problemas em ordem, veredito (aprovar, corrigir, refazer) |
+| `pesquisador-de-publico` | Pesquisa na web o que o público consome e acha bonito, com fontes, marcando fato e palpite |
+| `revisor-de-movimento` | Revisa animações contra a tese, as 6 perguntas, desempenho e movimento reduzido |
+
+**Comandos:** `/diretor`, `/briefing`, `/estrategia`, `/calibrar`, `/direcoes`, `/marca`, `/posts`, `/criticar`,
+`/auditar`, `/polir`, `/mais-ousado`, `/mais-quieto`.
+
+**Gancho:** depois de cada arquivo de interface escrito pelo agente, o verificador roda e avisa as falhas do piso
+(sem bloquear).
 
 ## Instalar
 
-**Claude Code (plugin)**
+**Claude Code (plugin, recomendado: traz skills, agentes, comandos e gancho)**
 ```
 /plugin marketplace add iacobuss/diretor-de-design
 /plugin install diretor-de-design@diretor-de-design
 ```
 
-**Claude Code (cópia simples)**: `git clone https://github.com/iacobuss/diretor-de-design && cd diretor-de-design && ./install.sh`
-(`./install.sh --extras` também instala as skills de terceiros que ele sabe usar).
+**Claude Code (sem plugin)**: `git clone https://github.com/iacobuss/diretor-de-design && cd diretor-de-design && ./install.sh`
+(skills, agentes e comandos; o gancho só vem com o plugin).
 
-**claude.ai**: em Configurações → Capacidades → Skills, envie a pasta de cada skill compactada em .zip
-(comece por `skills/diretor-de-design`).
+**claude.ai**: Configurações → Capacidades → Skills; envie cada pasta de `skills/` compactada em .zip
+(comece por `diretor-de-design`, `briefing` e `critica`).
 
 **Outros agentes** (Cursor, Codex, Gemini CLI): `npx skills add iacobuss/diretor-de-design`, ou copie `skills/`
-para a pasta de skills do agente. Os arquivos são Markdown comum.
+para a pasta de skills do agente. Tudo é Markdown e Node sem dependências (Playwright só para prints e criativos).
 
 ## Como usar
 
-- "Diretor, quero criar a marca de uma padaria de bairro em Curitiba."
-- "Olha meu site e me diz o que está fraco." (crítica com nota e próximos passos)
-- "Me dá três caminhos para o portfólio de uma fotógrafa."
-- "Qual a melhor forma de animar essa entrada sem pesar no celular?"
-
-Ele guarda a memória de cada projeto em `design/` (perfil do cliente, lições, briefing, tokens e prints de calibração).
-
-## Organização
-
 ```
-skills/            as 9 skills (cada pasta funciona sozinha)
-perfis/            modelo de perfil e um exemplo real (tiago/)
-scripts/checar.mjs checagem no navegador: prints 390/360/1440, rolagem lateral, console, foco, og:image
-docs/exemplo-padaria/ um caso de teste completo (briefing, direções, logo e testes)
-docs/pesquisa/     o estudo que deu origem a tudo: skills, mestres e tecnologia de 2026, com fontes
+/diretor quero criar a marca de uma padaria de bairro
+/briefing loja de roupas femininas em Curitiba, público 25–40
+/posts calendário de dezembro com foco em presentes
+/criticar http://localhost:3000
+/auditar src/
 ```
 
-## Princípios em uma linha cada
+Ou só converse: "Qual a diferença entre um logo bom e um ruim?", "Esse site está com cara de IA?".
 
-- O público decide: beleza é relativa, então primeiro o retrato do público e, antes de fechar, teste com pessoas dele.
-- Toda direção é hipótese: discutir, mostrar alternativa e o argumento contra.
-- Uma ideia por trabalho.
-- Conhecido + uma torção.
-- Faça o zague da categoria.
-- Uma assinatura; o resto quieto.
-- O tipo de negócio decide a primeira tela.
-- O conteúdo é a imagem.
-- Pico e fim.
-- Movimento a serviço da leitura.
-- Teste do espelho.
-- Apresentar em contexto.
-- O 1% a mais.
-- Nada inventado.
+O diretor guarda a memória de cada projeto na pasta `design/` do projeto: `perfil.md` (gosto do cliente),
+`PRODUCT.md` (briefing e retrato do público), `ESTRATEGIA.md`, `DESIGN.md` (tokens e exceções), `REDES.md`,
+`LICOES.md` (uma linha por rodada) e `calibracao/` (prints numerados).
+
+## Ferramentas incluídas
+
+```bash
+node skills/auditoria/scripts/lint.mjs src/                             # verificador: arquivo:linha, FALHA/AVISO
+node skills/pagina/scripts/checar.mjs http://localhost:3000             # prints 390/360/1440, rolagem lateral, console, foco
+node skills/redes-sociais/scripts/render-criativos.mjs posts.html out/  # cada [data-lamina] vira um PNG 1080×1350
+```
+
+## Para quem contribui
+
+Leia `AGENTS.md` (estrutura e convenções), `CONTRIBUTING.md` e rode `npm run check` antes de enviar.
+A pesquisa que fundamenta tudo está em `docs/pesquisa/`, com fontes; um caso completo em `docs/exemplo-padaria/`.
+As avaliações de comportamento estão em `evals/`.
 
 ## Licença e créditos
 

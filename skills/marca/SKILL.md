@@ -1,6 +1,9 @@
 ---
 name: marca
 description: Branding completo - estratégia, nome, logo (métodos e testes dos grandes estúdios), sistema de identidade (cor, tipo, imagem, voz), aplicações e apresentação em contexto, com o desenho do logo em SVG. Use para criar ou redesenhar marca, logo, identidade visual, manual de marca ou nome.
+license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # Marca e logo

@@ -1,0 +1,15 @@
+{
+  "name": "diretor-de-design",
+  "version": "1.1.0",
+  "description": "Um diretor de design e marketing para agentes de IA: briefing, público, direção, marca, páginas, movimento, vídeo, redes sociais, estratégia, crítica e auditoria.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "node skills/auditoria/scripts/lint.mjs",
+    "check": "npm run build && npm test"
+  },
+  "engines": { "node": ">=18" }
+}

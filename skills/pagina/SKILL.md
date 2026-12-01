@@ -1,6 +1,9 @@
 ---
 name: pagina
 description: Constrói sites e páginas com direção de arte - escolhe a estrutura pelo tipo de negócio, desenha a primeira tela antes do resto, aplica tokens, tipografia, cor, layout e o piso técnico (celular, acessibilidade, desempenho) e verifica no navegador. Use para criar, refazer ou melhorar site, landing, portfólio, loja ou seção.
+license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # Página e site
@@ -62,12 +65,12 @@ favicon, imagem de compartilhamento (og:image 1200×630).
 
 ## 8. Verificar no navegador (sempre, antes de mostrar)
 
-Rode `node checar.mjs <url>` (nesta pasta; precisa do Playwright): prints em 390, 360 e 1440, rolagem lateral,
+Rode `node scripts/checar.mjs <url>` (nesta skill; precisa do Playwright): prints em 390, 360 e 1440, rolagem lateral,
 erros de console, imagens quebradas, alvos pequenos, foco, título e og:image. Depois **olhe os prints** e chame
-`critica`. Corrija tudo que quebrar o piso.
+`critica` e `auditoria` (verificador do código). Corrija tudo que quebrar o piso.
 
 ## Arquivos desta skill
 
 - `estruturas.md`: 20 estruturas de página e qual tipo de negócio pede cada uma; seções por tipo.
-- `checar.mjs`: a checagem automática do passo 8.
+- `scripts/checar.mjs`: a checagem automática do passo 8.
 - `piso.md`: o piso técnico e de ofício (regras que podem ser verificadas).

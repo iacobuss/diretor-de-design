@@ -1,0 +1,17 @@
+{
+  "description": "Diretor de design: confere cada arquivo de interface escrito pelo agente e avisa as falhas do piso (sem bloquear).",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/skills/auditoria/scripts/lint.mjs\" --hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
