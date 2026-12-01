@@ -5,8 +5,8 @@ Para usar o diretor num projeto, veja o `README.md`.
 
 ## O que é
 
-Um diretor de design e marketing empacotado como skills: 12 skills, 3 agentes independentes, 12 comandos, um
-gancho que confere o código escrito e 49 regras verificáveis. Texto em português do Brasil; o diretor responde
+Um diretor de design e marketing empacotado como skills: 12 skills, 3 agentes independentes, 10 comandos, um
+gancho que confere o código escrito, 49 regras verificáveis e uma nota de 0 a 100. Texto em português do Brasil; o diretor responde
 na língua de quem pede. Serve a **qualquer** projeto: nada aqui pode depender de um cliente específico.
 
 ## Estrutura
@@ -17,12 +17,12 @@ skills/<nome>/            uma skill por pasta (kebab-case, sem acento)
   scripts/                opcional: Node 18+, sem dependências (Playwright só onde precisa de navegador)
   regras/ modelos/ *.md   opcional: material lido sob demanda, citado no SKILL.md
 agents/<nome>.md          agentes independentes (crítico, pesquisador de público, revisor de movimento)
-commands/<nome>.md        comandos /barra do plugin
+commands/<nome>.md        comandos /barra do plugin (nunca com o nome de uma skill: o comando esconde a skill)
 hooks/hooks.json          gancho PostToolUse que roda o verificador (sem bloquear)
 .claude-plugin/           manifesto do plugin e do marketplace
 scripts/build.mjs         compila skills/auditoria/regras/ em REGRAS.md
 tests/                    testes (node --test) e páginas de exemplo
-evals/                    casos para avaliar o comportamento do diretor
+evals/<caso>/              avaliações no formato do `claude plugin eval` (prompt.md + graders/)
 docs/pesquisa/            a pesquisa que fundamenta tudo, com fontes
 docs/exemplo-padaria/     um caso de ponta a ponta
 ```
@@ -47,8 +47,12 @@ docs/exemplo-padaria/     um caso de ponta a ponta
 ## Antes de enviar
 
 ```bash
-npm run check      # build das regras + testes (estrutura, links entre arquivos, verificador, versões)
+npm run check                 # build das regras + testes (estrutura, links, verificador, nota, versões)
+claude plugin validate .      # manifesto, skills, agentes, gancho
+claude plugin eval . --runs 2 -j 8 --scaffold   # comportamento, com e sem o plugin (custa uso)
 ```
+
+Uma mudança de comportamento (texto de skill) só entra se nenhum caso das avaliações piorar.
 
 Suba a versão em `package.json`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` e no
 `metadata.version` das skills que mudaram, e escreva no `CHANGELOG.md`.

@@ -1,9 +1,9 @@
 ---
 name: movimento
-description: Direção de movimento para web - tese de animação, as 6 perguntas, tempos e curvas, princípios da animação, rolagem, transições entre páginas, 3D e WebGPU, e a escolha da tecnologia certa em 2026 (CSS, GSAP, Motion, Lenis, Three.js/TSL, Rive, Lottie, Spline). Use para animar site, criar interação, efeito de rolagem, cena 3D ou revisar animação.
+description: Direção de movimento para web - tese de animação, as 6 perguntas, tempos e curvas, princípios da animação, rolagem, transições entre páginas, 3D e WebGPU, e a escolha da tecnologia certa em 2026 (CSS, GSAP, Motion, Lenis, Three.js/TSL, Rive, Lottie, Spline). Use para animar site, pôr animação em tudo, criar interação, efeito de rolagem, cena 3D ou revisar animação.
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Movimento

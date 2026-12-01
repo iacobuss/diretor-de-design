@@ -15,6 +15,8 @@ Lusion). Escrito em português do Brasil; responde na língua de quem pedir.
   acha bonito, confiável e suspeito) e, antes de fechar, testa com 3 a 5 pessoas dele.
 - **Discute, não obedece.** Toda direção vem com o que a sustenta, o argumento contra e uma alternativa.
 - **Design que vende.** Estratégia, oferta, funil e redes sociais fazem parte do trabalho, com venda honesta.
+- **Nota de 0 a 100.** Metade medida no navegador (celular, contraste, acessibilidade, desempenho, com limites da
+  WCAG e do Google), metade dada por um júri independente com rubrica. Defeito grave trava a nota em 69.
 - **Verificável.** 49 regras com errado e certo, um verificador que aponta `arquivo:linha` e um gancho que confere
   o código enquanto o agente escreve.
 - **Olho de fora.** Um crítico independente, que não viu o trabalho ser feito, dá nota e veredito.
@@ -33,8 +35,8 @@ Lusion). Escrito em português do Brasil; responde na língua de quem pedir.
 | `movimento` | Tese, 6 perguntas, tempos e curvas, escolha da tecnologia (CSS, GSAP, Motion, Three.js/TSL, Rive, Lottie) |
 | `video` | Roteiro, quadros, vídeo com código (Remotion, HyperFrames) ou IA, som, vinheta de logo |
 | `redes-sociais` | Perfil, pilares, ganchos, carrossel, Reels, Stories, legendas, calendário, anúncios, criativos em PNG |
-| `critica` | Teste com pessoas do público, júri com pesos do Awwwards, Nielsen, leis de UX, 9 passes de polimento |
-| `auditoria` | Verificador automático + 49 regras, achados em `arquivo:linha` por gravidade |
+| `critica` | Teste com pessoas do público, rubrica do júri (10 eixos), Nielsen, leis de UX, 9 passes de polimento |
+| `auditoria` | Nota de 0 a 100 medida no navegador, verificador automático + 49 regras, achados em `arquivo:linha` |
 
 | Agente | Para quê |
 |---|---|
@@ -42,8 +44,8 @@ Lusion). Escrito em português do Brasil; responde na língua de quem pedir.
 | `pesquisador-de-publico` | Pesquisa na web o que o público consome e acha bonito, com fontes, marcando fato e palpite |
 | `revisor-de-movimento` | Revisa animações contra a tese, as 6 perguntas, desempenho e movimento reduzido |
 
-**Comandos:** `/diretor`, `/briefing`, `/estrategia`, `/calibrar`, `/direcoes`, `/marca`, `/posts`, `/criticar`,
-`/auditar`, `/polir`, `/mais-ousado`, `/mais-quieto`.
+**Comandos:** `/diretor`, `/calibrar`, `/direcoes`, `/posts`, `/criticar`, `/nota`, `/auditar`, `/polir`,
+`/mais-ousado`, `/mais-quieto`. Toda skill também vira comando (`/briefing`, `/marca`, `/estrategia`...).
 
 **Gancho:** depois de cada arquivo de interface escrito pelo agente, o verificador roda e avisa as falhas do piso
 (sem bloquear).
@@ -72,6 +74,7 @@ para a pasta de skills do agente. Tudo é Markdown e Node sem dependências (Pla
 /briefing loja de roupas femininas em Curitiba, público 25–40
 /posts calendário de dezembro com foco em presentes
 /criticar http://localhost:3000
+/nota http://localhost:3000
 /auditar src/
 ```
 
@@ -85,6 +88,7 @@ O diretor guarda a memória de cada projeto na pasta `design/` do projeto: `perf
 
 ```bash
 node skills/auditoria/scripts/lint.mjs src/                             # verificador: arquivo:linha, FALHA/AVISO
+node skills/auditoria/scripts/nota.mjs index.html --saida notas/        # nota de 0 a 100, prints e relatório
 node skills/pagina/scripts/checar.mjs http://localhost:3000             # prints 390/360/1440, rolagem lateral, console, foco
 node skills/redes-sociais/scripts/render-criativos.mjs posts.html out/  # cada [data-lamina] vira um PNG 1080×1350
 ```
@@ -93,7 +97,7 @@ node skills/redes-sociais/scripts/render-criativos.mjs posts.html out/  # cada [
 
 Leia `AGENTS.md` (estrutura e convenções), `CONTRIBUTING.md` e rode `npm run check` antes de enviar.
 A pesquisa que fundamenta tudo está em `docs/pesquisa/`, com fontes; um caso completo em `docs/exemplo-padaria/`.
-As avaliações de comportamento estão em `evals/`.
+As avaliações de comportamento estão em `evals/` e rodam com `claude plugin eval .`.
 
 ## Licença e créditos
 

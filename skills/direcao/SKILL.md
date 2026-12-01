@@ -3,13 +3,16 @@ name: direcao
 description: Cria direções criativas para um site ou marca - auditoria da categoria, mundo cultural do público, três direções completas e diferentes (nome, ideia, paleta, tipografia, primeira tela, assinatura, risco), manifesto visual e teste do espelho. Use depois do briefing e das referências, ou quando pedirem "caminhos", "conceito" ou "identidade visual".
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Direção criativa
 
 Uma direção não é uma paleta: é **uma ideia com lógica interna** que decide cor, tipo, imagem, layout e movimento
-de uma vez. Pré-requisitos: `PRODUCT.md` e referências calibradas. Sem eles, volte.
+de uma vez. Pré-requisitos: `PRODUCT.md` e referências calibradas. Sem `PRODUCT.md`, volte ao `briefing`.
+Sem referências calibradas, **não pare quando a pessoa pediu as direções**: entregue as três agora, diga numa
+linha que a auditoria e o gosto são palpite, e ofereça calibrar (`referencias`) para refinar. Travar o pedido por
+causa do processo é burocracia, não direção.
 
 ## 1. Auditoria da categoria (Koto, Neumeier)
 

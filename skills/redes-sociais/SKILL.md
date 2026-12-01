@@ -3,7 +3,7 @@ name: redes-sociais
 description: Instagram e redes sociais com direção de arte e foco em venda - perfil, pilares de conteúdo, calendário, ganchos, posts, carrosséis, Reels, Stories, legendas e anúncios, e produção dos criativos em PNG com um sistema visual da marca. Use para criar posts, criativos, carrossel, Reels, plano de conteúdo, bio ou anúncio no Instagram, TikTok ou LinkedIn.
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Redes sociais (Instagram primeiro)
@@ -13,6 +13,11 @@ e comprar**. Cada post serve a um dos dois, e ao objetivo da estratégia (skill 
 volte a ela: post bonito sem objetivo é decoração.
 
 ## 1. Antes de criar
+
+**Quando a pessoa diz "não sei o que postar", a primeira resposta já entrega valor:** um palpite de 3 a 4 pilares
+para o tipo de negócio (com um exemplo de post e de gancho em cada) e o ritmo da semana. Depois vêm as 3 perguntas
+para acertar o palpite (público, objetivo, o que ela consegue produzir). Só pergunta, sem palpite, parece que o
+diretor não sabe.
 
 Confirme (ou pergunte, máximo 3 por vez): o que vende e para quem (retrato do público), o objetivo do perfil
 (vender local, gerar orçamentos, autoridade, portfólio), a oferta atual, o que já foi postado e funcionou, e

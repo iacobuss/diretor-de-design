@@ -3,7 +3,7 @@ name: critica
 description: Crítica de design com a régua de um júri - nota com os pesos do Awwwards, heurísticas de Nielsen, leis de UX, análise de cor e tipo, personas, tiques de IA, piso técnico e passes de polimento até chegar ao nível de premiação. Use para revisar site, página, marca, logo, animação ou vídeo, ou quando perguntarem "o que acha?" ou "está bom?".
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Crítica e polimento
@@ -31,7 +31,14 @@ A sua nota é palpite; a reação do público é dado. Com 3–5 pessoas do púb
 Perguntas neutras sempre: nunca "achou bonito?", nunca explique antes. Se não der para testar, entregue dizendo
 "ainda não validado com o público". Grave as palavras em `LICOES.md`.
 
-## 2. Júri (nota de 1 a 10 por critério)
+## 2. Nota (0 a 100) e júri
+
+Para dar nota a uma página, siga a seção "Nota" da skill `auditoria`. A nota medida no navegador vale 40%, e
+a rubrica do júri (`RUBRICA.md`, 10 eixos de 1 a 5) vale 60%. Os eixos são público, ideia, hierarquia,
+tipografia, cor, composição, imagem, texto, movimento e acabamento. Quem preenche a rubrica é o agente `critico`,
+que não viu o trabalho ser feito. Faixas: 85 é "pronto para mostrar"; 93 é nível de prêmio.
+
+Para uma conversa rápida, sem script, use a régua abaixo e diga que é uma leitura, não uma nota medida.
 
 | Critério | Peso | Pergunta |
 |---|---|---|

@@ -1,9 +1,9 @@
 ---
 name: auditoria
-description: Auditoria de design no código de um site ou app - roda o verificador automático (tiques de IA, acessibilidade, movimento, cor, tipo, verdade), confere as regras do diretor e devolve achados no formato arquivo:linha, por gravidade. Use quando pedirem "audita meu site", "revisa o código do design", "confere acessibilidade" ou antes de publicar.
+description: Auditoria e nota de design de um site ou app - mede a página no navegador e dá nota de 0 a 100 por categoria (primeira tela, celular, contraste, acessibilidade, sistema visual, desempenho, acabamento, tiques), roda o verificador de código e devolve achados em arquivo:linha. Use quando pedirem "audita meu site", "dá uma nota", "quão bom está", "confere acessibilidade" ou antes de publicar.
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   argument-hint: <arquivo|pasta>
 ---
 
@@ -12,7 +12,24 @@ metadata:
 Revisão do **código** contra as regras do diretor. Complementa a skill `critica` (que olha os prints, o público e
 a ideia). Uma auditoria boa é curta, verificável e diz onde corrigir.
 
-## Como funciona
+## Nota (0 a 100)
+
+Quando pedirem nota ou "quão bom está", rode a nota medida e depois chame o júri:
+
+1. `node scripts/nota.mjs <url|arquivo.html> --saida design/notas/<data>`. O script abre a página em 390, 360 e
+   1440 px e com movimento reduzido. Dá nota de 0 a 10 em 8 categorias e grava nota.md, nota.json e os
+   prints. Os limites e as fontes (WCAG 2.2, Core Web Vitals) estão em `CRITERIOS.md`.
+2. Chame o agente `critico` com os prints e `design/PRODUCT.md`. Ele preenche a rubrica de `critica/RUBRICA.md`
+   (10 eixos de 1 a 5) e devolve o juri.json.
+3. `node scripts/nota.mjs <alvo> --juri juri.json --saida design/notas/<data>` junta tudo: 40% medida e 60% júri.
+   Uma **trava** (rolagem lateral, nenhuma ação na primeira tela, erro de JS, número inventado) segura a nota em 69.
+4. Entregue a nota final e a faixa ("pronto para mostrar" é a partir de 85), as 3 maiores perdas e o que leva a
+   nota a subir. Compare com a nota anterior em `design/notas/`, se houver.
+
+Nunca dê nota de cabeça: sem o script e sem os prints, diga que não mediu. `--min 85` faz o script sair com
+código 1 abaixo de 85, para usar como portão antes de publicar.
+
+## Achados no código
 
 1. **Verificador automático.** Rode `node scripts/lint.mjs <arquivo|pasta>` (nesta pasta da skill; Node 18+,
    sem dependências). Ele acha sozinho: `transition: all`, animação de propriedades de layout, falta de
@@ -77,3 +94,5 @@ as FALHAS na hora, sem bloquear (`hooks/hooks.json` na raiz do repositório).
 - `REGRAS.md`: todas as regras compiladas (gerado por `npm run build` na raiz).
 - `regras/`: uma regra por arquivo, com `regras/_secoes.md` (grupos e impacto) e `regras/_modelo.md` (para criar regras).
 - `scripts/lint.mjs`: o verificador.
+- `scripts/nota.mjs`: a nota medida no navegador (Playwright) e a nota final com o júri.
+- `CRITERIOS.md`: cada verificação da nota, com peso, limite e fonte.

@@ -3,12 +3,15 @@
   "owner": {
     "name": "Tiago (iacobuss)"
   },
+  "metadata": {
+    "description": "Diretor de design e marketing para agentes: público primeiro, marca, páginas, movimento, vídeo, Instagram, estratégia e nota de 0 a 100."
+  },
   "plugins": [
     {
       "name": "diretor-de-design",
       "source": "./",
-      "description": "Diretor de design e marketing com 12 skills, 3 críticos independentes, 12 comandos e verificador automático.",
-      "version": "1.1.0"
+      "description": "Diretor de design e marketing com 12 skills, 3 críticos independentes, 13 comandos, verificador automático e nota de 0 a 100.",
+      "version": "1.2.0"
     }
   ]
 }
