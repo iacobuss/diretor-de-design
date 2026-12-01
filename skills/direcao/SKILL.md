@@ -33,6 +33,8 @@ Para cada uma:
 Nome: (duas palavras com imagem, não adjetivo)
 Ideia: (uma frase; a "uma coisa" que a pessoa lembra)
 Veio de: referências nº __, __ e o sistema visual "__"
+Público: o que no retrato do público sustenta esta direção (fato ou palpite)
+Contra: o melhor argumento contra ela e como o público pode lê-la errado
 Cor: 4–6 tons com nome e hex (60/30/10: ambiente, apoio, acento)
 Tipo: título (família, peso, por que) + texto (família); no máximo duas famílias
 Imagem: foto / ilustração / tipo como imagem / 3D; como é tratada

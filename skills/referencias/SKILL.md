@@ -34,7 +34,7 @@ Com Playwright ou navegador disponível: abra, **role a página inteira**, tire 
 computador (1440 px). Anote para cada um: tipo de negócio, estrutura das seções, primeira tela, assinatura,
 tipo e cor. Sem navegador: peça ao cliente prints ou links, ou use a busca e descreva com honestidade.
 
-Busque **dentro da categoria** (para ver o padrão e fugir dele) e **fora** (para achar a torção).
+Comece pelo que **o público já consome** (as referências do retrato do público, skill `briefing`); depois busque **dentro da categoria** (para ver o padrão e fugir dele) e **fora** (para achar a torção).
 Mínimo: 4 da categoria, 4 de fora.
 
 ## 3. Calibração (gosto / não gosto)
@@ -46,6 +46,9 @@ Mínimo: 4 da categoria, 4 de fora.
 4. Escreva a leitura em 3 linhas e confirme: "Você gosta de X e Y, não gosta de Z. Certo?"
 5. Grave em `design/perfil.md` com data, números escolhidos e a leitura. Guarde os prints em
    `design/calibracao/`.
+
+**Calibre também o público**: mostre o mesmo painel a 3–5 pessoas do público e compare com as escolhas do cliente.
+Onde os dois discordam, mostre a diferença ao cliente e recomende o lado do público.
 
 Recalibre quando uma direção for recusada ou o projeto for muito diferente dos anteriores.
 

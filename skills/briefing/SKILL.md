@@ -14,8 +14,9 @@ Anote em duas colunas: **fatos** (projetos reais, fotos, números com fonte, dep
 
 ## 1. As perguntas (no máximo 3 por vez, cada uma com a sua sugestão)
 
-1. **Público principal.** Quem é, em que situação chega (celular na rua? computador no trabalho?), o que precisa
-   decidir. Se houver vários, peça **um principal**: a página serve primeiro a ele.
+1. **Público principal.** Sempre a primeira pergunta. Quem é, em que situação chega (celular na rua? computador no
+   trabalho?), o que precisa decidir. Se houver vários, peça **um principal**: a página serve primeiro a ele.
+   Depois, monte o retrato da seção 1b.
 2. **Ação única.** O que a pessoa deve fazer ao sair: chamar no WhatsApp, reservar, comprar, pedir orçamento,
    baixar o currículo. Uma. As outras são secundárias.
 3. **A uma ideia.** "Se a pessoa lembrar de uma coisa, qual é?" e "por que você e não o concorrente?"
@@ -24,6 +25,24 @@ Anote em duas colunas: **fatos** (projetos reais, fotos, números com fonte, dep
 5. **Tom em extremo.** Peça uma imagem, não um adjetivo: "revista de moda", "oficina", "painel de avião",
    "festa de bairro". Recuse "limpo e moderno".
 6. **Gosto.** "Mande 3 sites que você acha bonitos e 1 que acha feio" (ou calibre com a skill `referencias`).
+
+## 1b. Retrato do público (obrigatório; beleza é relativa)
+
+Entenda o público o máximo possível antes de qualquer desenho. Pergunte ao cliente o que ele sabe e **pesquise o resto**:
+
+| O que descobrir | Como descobrir |
+|---|---|
+| Quem é (idade, trabalho, renda, cidade, rotina) | Cliente; clientes atuais; avaliações no Google e no Instagram |
+| O que consome (marcas, lojas, apps, redes, música, programas, lugares) | Perfis que ele segue; o que os concorrentes que dão certo postam; comentários |
+| O que acha **bonito, confiável e caro** | Sites e perfis que ele usa e elogia; prints que o cliente manda; perguntar a 3 clientes reais |
+| O que acha **feio, barato ou suspeito** | Reclamações em avaliações; concorrentes que ele evita |
+| Como fala (palavras, gírias, formalidade) | Comentários, mensagens de WhatsApp que o cliente recebe, avaliações |
+| Em que aparelho e situação vê | Cliente; dados de acesso, se houver |
+| O que o faz desistir | Avaliações negativas; perguntas que ele sempre faz ao cliente |
+
+Escreva o retrato em 8–10 linhas e marque cada linha como **fato** (veio de dado ou do cliente) ou **palpite**
+(precisa confirmar). Com o retrato, liste **5–8 referências que o público já ama** (não que você ama): são elas que
+guiam a direção. Quando o gosto do cliente for diferente do gosto do público, diga isso ao cliente agora, não depois.
 
 ## 2. Classifique (você decide, depois conta)
 
@@ -52,6 +71,9 @@ Anote em duas colunas: **fatos** (projetos reais, fotos, números com fonte, dep
 ```markdown
 # <Projeto>
 - Público principal: ... (situação: ...)
+- Retrato do público (fato/palpite): ...
+- O que o público consome e acha bonito: ... | acha feio ou suspeito: ...
+- Referências que o público já ama: ...
 - Ação única: ...
 - A uma ideia: ...
 - Por que ele e não o concorrente: ...

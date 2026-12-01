@@ -64,6 +64,8 @@ docs/pesquisa/     o estudo que deu origem a tudo: skills, mestres e tecnologia 
 
 ## Princípios em uma linha cada
 
+- O público decide: beleza é relativa, então primeiro o retrato do público e, antes de fechar, teste com pessoas dele.
+- Toda direção é hipótese: discutir, mostrar alternativa e o argumento contra.
 - Uma ideia por trabalho.
 - Conhecido + uma torção.
 - Faça o zague da categoria.

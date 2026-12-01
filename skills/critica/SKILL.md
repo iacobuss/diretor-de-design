@@ -15,6 +15,19 @@ Critique antes de mostrar ao cliente, não depois.
   fez não vê os próprios defeitos.
 - Compare com 2 vencedores reais da mesma categoria (calibração); sem comparação, toda nota infla.
 
+## 1b. Teste com pessoas do público (antes de dar por pronto)
+
+A sua nota é palpite; a reação do público é dado. Com 3–5 pessoas do público (não amigos designers, não o cliente):
+1. **Cinco segundos**: mostre a primeira tela por 5 s, esconda e pergunte "o que é isso? para quem é? o que você
+   faria?". Se não souberem, a primeira tela falhou.
+2. **Primeira palavra**: "que palavra vem à cabeça?". Anote as palavras exatas ("terror", "caro", "infantil",
+   "confiável"). Duas pessoas dizendo a mesma palavra ruim = problema real.
+3. **Preferência**: mostre 2–3 direções lado a lado, sem dizer qual é a sua: "qual você confiaria mais para
+   contratar/comprar? por quê?".
+4. **Tarefa**: peça para fazer a ação única no celular dela (chamar no WhatsApp, reservar). Observe onde trava; não ajude.
+Perguntas neutras sempre: nunca "achou bonito?", nunca explique antes. Se não der para testar, entregue dizendo
+"ainda não validado com o público". Grave as palavras em `LICOES.md`.
+
 ## 2. Júri (nota de 1 a 10 por critério)
 
 | Critério | Peso | Pergunta |
