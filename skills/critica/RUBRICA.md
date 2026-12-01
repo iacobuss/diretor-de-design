@@ -14,10 +14,12 @@ Quem julga é o agente `critico`, sem o contexto de quem fez. Ele olha os prints
    ela tem que a categoria não tem. Para dar 5, cite um site real do mesmo nível.
 3. **Compare com 2 referências da mesma categoria** (Awwwards, Site of the Day, ou as do `design/calibracao/`).
    Sem comparação, toda nota sobe.
-4. **Cada nota vem com um motivo de uma linha**, apontando onde: "título some no 360", nunca "boa tipografia".
-5. **Não dê 5 em mais de 3 eixos.** Se tudo merece 5, você não está comparando.
-6. **Na dúvida entre duas notas, dê a menor** e escreva o que levaria à maior.
-7. **Em decisões que importam** (entrega ao cliente, lançamento), rode o crítico 3 vezes e use a mediana de cada
+4. **Compare com a média.** Imagine a página que qualquer gerador faria para este negócio. Quanto mais parecida,
+   menor `ideia` e `composicao`. Igual à média é 2, por mais bem-feita que seja.
+5. **Cada nota vem com um motivo de uma linha**, apontando onde: "título some no 360", nunca "boa tipografia".
+6. **Não dê 5 em mais de 3 eixos.** Se tudo merece 5, você não está comparando.
+7. **Na dúvida entre duas notas, dê a menor** e escreva o que levaria à maior.
+8. **Em decisões que importam** (entrega ao cliente, lançamento), rode o crítico 3 vezes e use a mediana de cada
    eixo. Um juiz só varia.
 
 ## Os 10 eixos (de 1 a 5)
@@ -29,7 +31,7 @@ Quem julga é o agente `critico`, sem o contexto de quem fez. Ele olha os prints
 | `hierarquia` | 10 | Tudo tem o mesmo peso e o olho não sabe onde começar. | Ordem de leitura clara, mas sem contraste decidido. | Em 5 s se lê quem, o quê e a ação. Uma coisa mais alta por tela. |
 | `tipografia` | 10 | Fontes brigando, quebras ruins, corpo pequeno. | Correta e neutra: dá para ler, não dá para lembrar. | A letra é voz da marca. Escala firme, quebras à mão, medida e entrelinha certas. |
 | `cor` | 10 | Cores sem sistema, ou paleta que contradiz o público (neon numa clínica de bebês). | Paleta coerente, mas de template. | Paleta própria, que vem da cena de uso, em 60/30/10. Passa no teste em cinza. |
-| `composicao` | 10 | Formato de IA: herói centrado, três cartões e números, tudo da mesma largura e no mesmo ritmo. | Arrumada, com algum ritmo, mas previsível. | Ritmo com mudança de tempo. Espaço com intenção e uma estrutura que só serve a esta marca. |
+| `composicao` | 10 | Formato de IA: herói centrado com selo, três cartões com ícone, faixa de números, 1-2-3, tudo da mesma largura e no mesmo ritmo. | Arrumada, com algum ritmo, mas previsível. | Ritmo com mudança de tempo. Espaço com intenção e uma estrutura que só serve a esta marca. |
 | `imagem` | 10 | Banco de imagem, ícone no lugar da foto, ou caixa vazia de degradê. | Fotos reais, mas sem direção (luz, corte e cor soltos). | Imagem com direção. Mostra o produto ou o trabalho, e é dele, não de qualquer um. |
 | `texto` | 10 | Palavras vazias ("soluções inovadoras"), botão "Saiba mais", nada sobre o cliente. | Claro, mas genérico: diz o que é, não por que escolher. | Na língua do público. Responde a objeção certa, o botão diz o que acontece e não há uma palavra sobrando. |
 | `movimento` | 5 | Atrapalha: tudo sobe e aparece, trava a leitura, some com movimento reduzido. | Discreto e correto, sem tese. | Um momento autoral que serve à ideia, rápido no resto e completo com movimento reduzido. |
@@ -45,6 +47,8 @@ Uma trava segura a nota final em 69. Use só quando for verdade e explique em um
 - A palavra provável do público é ruim para o negócio.
 - A primeira tela não diz o que é nem para quem.
 - Marca de terceiros usada como enfeite.
+- Cara de IA forte: o detector achou 4 sinais ou mais (a nota medida já trava sozinha), ou, numa peça que não é
+  página, você reconhece o molde de gerador (logo de redemoinho, post de template, imagem gerada fingindo foto).
 
 ## Formato do `juri.json`
 

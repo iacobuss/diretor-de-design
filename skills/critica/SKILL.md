@@ -3,7 +3,7 @@ name: critica
 description: Crítica de design com a régua de um júri - nota com os pesos do Awwwards, heurísticas de Nielsen, leis de UX, análise de cor e tipo, personas, tiques de IA, piso técnico e passes de polimento até chegar ao nível de premiação. Use para revisar site, página, marca, logo, animação ou vídeo, ou quando perguntarem "o que acha?" ou "está bom?".
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Crítica e polimento

@@ -2,6 +2,7 @@
 titulo: Sem a grade de cartões iguais por padrão
 impacto: MÉDIO
 tags: layout, tiques
+detector: cartoes-com-icone
 ---
 
 ## Sem a grade de cartões iguais por padrão

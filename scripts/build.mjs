@@ -29,7 +29,8 @@ let saida = `# Regras do diretor de design (v${versao})
 > Gerado por \`npm run build\` a partir de \`regras/\`. Não edite à mão: edite a regra e rode o build.
 
 ${regras.length} regras em ${secoes.length} grupos, por impacto. As marcadas com **[lint]** são conferidas
-automaticamente por \`scripts/lint.mjs\` (desta skill); as outras pedem olho (crítica, teste com o público, navegador).
+automaticamente por \`scripts/lint.mjs\`; as marcadas com **[detector]**, pelo detector de cara de IA no navegador
+(\`scripts/cara-de-ia.mjs\`, também dentro de \`scripts/nota.mjs\`); as outras pedem olho (crítica, teste com o público, navegador).
 
 ## Índice
 
@@ -43,7 +44,7 @@ for (const s of secoes) {
 for (const s of secoes) {
   saida += `\n---\n\n# ${s.n}. ${s.titulo}\n\n**Impacto:** ${s.impacto}. ${s.descricao}\n`;
   for (const r of regras.filter(r => r.id.startsWith(s.prefixo + '-'))) {
-    const corpo = r.corpo.replace(/^## (.+)$/m, (_, t) => `## \`${r.id}\` ${t}${r.meta.lint ? ' [lint]' : ''}`);
+    const corpo = r.corpo.replace(/^## (.+)$/m, (_, t) => `## \`${r.id}\` ${t}${r.meta.lint ? ' [lint]' : ''}${r.meta.detector ? ' [detector]' : ''}`);
     saida += `\n${corpo}\n`;
   }
 }

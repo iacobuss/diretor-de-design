@@ -25,6 +25,8 @@ const REGRA = {
   'metrica-suspeita': 'verdade-nada-inventado', 'botao-vago': 'texto-botao-diz-acao',
   'palavras-vazias': 'texto-palavras-vazias', 'superficies': 'detalhe-superficies',
   'emoji-icone': 'detalhe-sem-emoji-icone', 'setas': 'detalhe-setas',
+  'roxo-padrao': 'ia-roxo-padrao', 'fonte-padrao': 'ia-fonte-padrao', 'brilho-colorido': 'ia-brilho-colorido',
+  'borda-lateral': 'ia-borda-lateral', 'titulo-em-fragmentos': 'ia-titulo-em-fragmentos',
 };
 
 function arquivos(alvos) {
@@ -97,6 +99,17 @@ export function verificar(caminhos, base = process.cwd()) {
       const hs = (m[1].match(/#[0-9a-f]{6}\b|#[0-9a-f]{3}\b/gi) || []).map(hue).filter(h => h !== null);
       if (hs.some(h => h >= 250 && h <= 300) && hs.some(h => h >= 195 && h < 250)) add(arq, l, 'AVISO', 'gradiente', 'gradiente roxo-azul (padrão de template)');
     });
+    // --- cara de IA (o detector no navegador vê mais; aqui só o que o código entrega sozinho)
+    cada(/#(6366f1|4f46e5|818cf8|8b5cf6|7c3aed|a855f7|667eea|764ba2)\b|\b(bg|from|to|via|text|border|ring)-(indigo|violet|purple)-[3-7]00\b/gi,
+      (m, l) => add(arq, l, 'AVISO', 'roxo-padrao', `"${m[0]}": roxo/índigo de template; a cor vem do mundo do público`));
+    cada(/box-shadow\s*:[^;}{]*\d+px\s+(\d{2,})px[^;}{]*rgba?\((?![^)]*\b0\s*,\s*0\s*,\s*0\b)[^)]*\)/g, (m, l) => {
+      if (+m[1] >= 20) add(arq, l, 'AVISO', 'brilho-colorido', 'sombra colorida grande (glow)');
+    });
+    cada(/border-(left|top)\s*:\s*([3-9]|\d{2})px\s+solid\s+(#[0-9a-f]{3,8}|var\(--[\w-]*(acento|accent|primary|brand|roxo|violet|cor)[\w-]*\))/gi,
+      (m, l) => add(arq, l, 'AVISO', 'borda-lateral', `borda colorida só no ${m[1] === 'left' ? 'lado esquerdo' : 'topo'}: tique de cartão de IA`));
+    cada(/font-family\s*:\s*["']?(Inter|Roboto|Poppins|Montserrat|Open Sans|Lato)\b/g, (m, l) => {
+      if (!/--[\w-]+\s*:\s*$/.test(txt.slice(Math.max(0, m.index - 40), m.index))) add(arq, l, 'AVISO', 'fonte-padrao', `${m[1]}: a fonte que todo gerador escolhe; só com motivo no DESIGN.md`);
+    });
     cada(/backdrop-filter\s*:\s*blur|backdrop-blur/g, (m, l) => add(arq, l, 'AVISO', 'vidro', 'vidro/desfoque; só com motivo registrado'));
     const soltas = txt.split('\n').filter(li => /#[0-9a-f]{3,8}\b/i.test(li) && !/--[\w-]+\s*:/.test(li) && !/<meta|href=|src=|&#/.test(li)).length;
     if (soltas > 15) add(arq, 1, 'AVISO', 'tokens', `${soltas} linhas com cor solta; defina variáveis em :root`);
@@ -127,7 +140,8 @@ export function verificar(caminhos, base = process.cwd()) {
         (m, l) => add(arq, l, 'AVISO', 'metrica-suspeita', `"${m[0].trim()}": confirme que é real e tem fonte`));
       cada(/>\s*(Saiba mais|Clique aqui|Leia mais|Ver mais|Learn more|Click here|Read more)\s*</gi, (m, l) => add(arq, l, 'AVISO', 'botao-vago', `"${m[1]}": diga o que acontece`));
       let vazias = 0;
-      cada(/\b(soluç(ão|ões) (inovador|digita|complet|integrad)\w*|inovador(a|es|as)?|excelência|disruptiv\w+|alavanc\w+|sinergia|de ponta|next[- ]level|cutting[- ]edge|seamless|elevate)\b/gi,
+      cada(/<h[12]\b[^>]*>\s*([^<\s][^<.]{0,20}\.\s+){2,}[^<.]{0,20}\.?\s*<\/h[12]>/gi, (m, l) => add(arq, l, 'AVISO', 'titulo-em-fragmentos', 'título em fragmentos com ponto ("Rápido. Simples."); escreva uma frase com fato'));
+      cada(/\b(soluç(ão|ões) (inovador|digita|complet|integrad|personalizad)\w*|inovador(a|es|as)?|excelência|disruptiv\w+|alavanc\w+|sinergia|de ponta|next[- ]level|cutting[- ]edge|seamless|elevate|potencializ\w+|desbloquei\w+|próximo nível|experiência (única|incrível|excepcional)|sem (complicaç\w+|enrolação|frescura|mistério|burocracia)|tudo (o )?que você precisa|supercharge|unlock your)\b/gi,
         (m, l) => { if (vazias++ < 3) add(arq, l, 'AVISO', 'palavras-vazias', `"${m[0]}": troque por um fato`); });
       cada(/<(button|a|h[1-3]|li)\b[^>]*>\s*(\p{Extended_Pictographic})/gu, (m, l) => add(arq, l, 'AVISO', 'emoji-icone', `emoji "${m[2]}" como ícone em <${m[1]}>`));
       const setas = txt.match(/<(a|button)\b[^>]*>[^<]*(→|->|&rarr;)\s*<\/(a|button)>/g) || [];
@@ -178,9 +192,11 @@ if (args.includes('--hook')) {
   let evento = {}; try { evento = JSON.parse(readFileSync(0, 'utf8')); } catch {}
   const arq = evento?.tool_input?.file_path;
   if (!arq || !EXT.has(extname(arq).toLowerCase()) || !existsSync(arq) || ['.js', '.mjs', '.ts'].includes(extname(arq))) process.exit(0);
-  const falhas = verificar([arq], evento.cwd || process.cwd()).filter(a => a.nivel === 'FALHA' && a.id !== 'reduced-motion');
+  // FALHAS e os avisos de cara de IA (regras ia-*): checagem mecânica funciona melhor que instrução escrita
+  const IA = new Set(['gradiente', 'vidro', 'rotulo-caixa-alta', 'palavra-destacada', 'emoji-icone', 'palavras-vazias', 'numeracao']);
+  const falhas = verificar([arq], evento.cwd || process.cwd()).filter(a => (a.nivel === 'FALHA' && a.id !== 'reduced-motion') || a.regra?.startsWith('ia-') || IA.has(a.id));
   if (falhas.length) {
-    const texto = 'Diretor de design (lint): ' + falhas.map(a => `${a.arquivo}:${a.linha} ${a.regra}: ${a.msg}`).join(' | ');
+    const texto = 'Diretor de design (lint; cara de IA e piso; corrija ou registre o motivo no DESIGN.md): ' + falhas.map(a => `${a.arquivo}:${a.linha} ${a.regra}: ${a.msg}`).join(' | ');
     process.stdout.write(JSON.stringify({ hookSpecificOutput: { hookEventName: 'PostToolUse', additionalContext: texto } }));
   }
   process.exit(0);

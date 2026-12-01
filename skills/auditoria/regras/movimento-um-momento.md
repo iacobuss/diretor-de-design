@@ -3,6 +3,7 @@ titulo: Um momento autoral, o resto calmo
 impacto: MÉDIO
 tags: movimento
 lint: sobe-e-aparece
+detector: aparece-em-tudo
 ---
 
 ## Um momento autoral, o resto calmo

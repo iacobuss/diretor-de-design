@@ -22,37 +22,42 @@ Ordem, impacto e prefixo de cada grupo de regras. O prefixo é o começo do nome
 **Impacto:** ALTO  
 **Descrição:** Uma ideia própria, com lógica interna, é o que separa design memorável de template.
 
-## 5. Marca e logo (marca)
+## 5. Contra a cara de IA (ia)
+
+**Impacto:** ALTO  
+**Descrição:** O gerador puxa para a média: as mesmas fontes, o roxo, o herói centralizado, os cartões com ícone. O público percebe em segundos e confia menos. Cada escolha precisa de motivo.
+
+## 6. Marca e logo (marca)
 
 **Impacto:** ALTO  
 **Descrição:** O sinal vive anos e em todo tamanho. Testes simples evitam refazer a identidade depois.
 
-## 6. Tipografia (tipo)
+## 7. Tipografia (tipo)
 
 **Impacto:** ALTO  
 **Descrição:** Tipo é a maior parte do que se vê numa página. Hierarquia e leitura vêm dele.
 
-## 7. Cor (cor)
+## 8. Cor (cor)
 
 **Impacto:** ALTO  
 **Descrição:** Cor organiza a atenção e carrega a marca. Usada demais, vira ruído; sem sistema, vira bagunça.
 
-## 8. Layout e estrutura (layout)
+## 9. Layout e estrutura (layout)
 
 **Impacto:** MÉDIO-ALTO  
 **Descrição:** A ordem e o espaço decidem o que a pessoa vê primeiro e se ela chega à ação.
 
-## 9. Movimento (movimento)
+## 10. Movimento (movimento)
 
 **Impacto:** MÉDIO  
 **Descrição:** Movimento bom guia o olho e responde ao toque; movimento ruim cansa, pesa e exclui.
 
-## 10. Texto de interface (texto)
+## 11. Texto de interface (texto)
 
 **Impacto:** MÉDIO  
 **Descrição:** Palavras são design. Botão vago e texto longo derrubam a ação principal.
 
-## 11. Acabamento (detalhe)
+## 12. Acabamento (detalhe)
 
 **Impacto:** BAIXO-MÉDIO  
 **Descrição:** O 1% a mais: estados e superfícies que ninguém pede e todo mundo sente.

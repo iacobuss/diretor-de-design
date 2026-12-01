@@ -6,7 +6,7 @@ Para usar o diretor num projeto, veja o `README.md`.
 ## O que é
 
 Um diretor de design e marketing empacotado como skills: 12 skills, 3 agentes independentes, 10 comandos, um
-gancho que confere o código escrito, 49 regras verificáveis e uma nota de 0 a 100. Texto em português do Brasil; o diretor responde
+gancho que confere o código escrito, 69 regras verificáveis, um detector de cara de IA e uma nota de 0 a 100. Texto em português do Brasil; o diretor responde
 na língua de quem pede. Serve a **qualquer** projeto: nada aqui pode depender de um cliente específico.
 
 ## Estrutura

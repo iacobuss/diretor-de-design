@@ -3,6 +3,7 @@ titulo: Sem emoji como ícone
 impacto: BAIXO
 tags: acabamento, tiques
 lint: emoji-icone
+detector: emoji-icone
 ---
 
 ## Sem emoji como ícone

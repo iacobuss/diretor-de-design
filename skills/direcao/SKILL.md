@@ -3,7 +3,7 @@ name: direcao
 description: Cria direções criativas para um site ou marca - auditoria da categoria, mundo cultural do público, três direções completas e diferentes (nome, ideia, paleta, tipografia, primeira tela, assinatura, risco), manifesto visual e teste do espelho. Use depois do briefing e das referências, ou quando pedirem "caminhos", "conceito" ou "identidade visual".
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Direção criativa
@@ -30,6 +30,13 @@ O objetivo não é o oposto previsível (também é clichê): é o **zague que s
    preço, balança, farinha no balcão, quadro de giz, toldo listrado.
 5. Escolha 2–3 deles para virar direções.
 
+## 2b. Ficha da média (antes das direções)
+
+Escreva em 5 linhas a versão que qualquer gerador faria para este briefing: fonte, cor, primeira tela, ordem das
+seções e frase do título. Mostre ao cliente junto das direções: é o que vocês **não** vão fazer. Cada direção
+precisa diferir dela em pelo menos 4 dos 5 pontos (teste da média). A porta segura também: segura não é média.
+Lista dos padrões de IA e da segunda moda: `diretor-de-design/tiques.md`.
+
 ## 3. Três direções completas
 
 Faça **três bem diferentes**, sendo uma a **porta segura** (o padrão da categoria feito com excelência).
@@ -50,6 +57,8 @@ Movimento: o momento autoral (um) e o tom do resto
 Risco honesto: onde pode dar errado para este público
 ```
 
+**Teste da média**: difere da ficha da média em 4 dos 5 pontos? Cada fonte e cor tem motivo no público ou na ideia
+(não vale "porque não é Inter")?
 **Teste do espelho**: trocando o nome, a direção serviria para o concorrente? Então troque uma decisão e diga qual.
 **Teste da legenda**: se a ideia precisa de explicação para ser entendida, simplifique.
 **Teste do tipo de negócio**: a primeira tela respeita o que o tipo pede (skill `briefing`)?

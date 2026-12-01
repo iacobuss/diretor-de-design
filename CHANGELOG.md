@@ -1,5 +1,20 @@
 # Mudanças
 
+## 1.3.0 (01/12/2026)
+- **Contra a cara de IA.** Pesquisa com medições (Krebs, 1.590 páginas; Universidade de Washington, 73 sites com
+  88% em 6 formatos), opiniões de designers (Collins, Oberman, Pentagram, JKR, Koto) e dados de confiança
+  (`docs/pesquisa/04-cara-de-ia.md`).
+- **Detector** `auditoria/scripts/cara-de-ia.mjs`: 21 sinais medidos no DOM e no estilo calculado. 0-1 limpa,
+  2-3 leve, 4 ou mais forte. Entra na nota (categoria "Cara de IA e tiques", peso 15) e trava em 69 quando forte.
+- **20 regras `ia-*`** (fonte e roxo padrão, brilho, vidro, herói centralizado, selo, borda lateral, faixa de
+  números, 1-2-3, tudo em cartão, escuro cinza, título em fragmentos, travessão, segunda moda, estrutura pela
+  matéria, gesto à mão, logo genérico, imagem gerada, referência e não adjetivo, primeira ideia). O verificador
+  ganhou as checagens que dá para fazer no código, e o gancho mostra os avisos de cara de IA.
+- **Processo contra a média** (`diretor-de-design/tiques.md`): ficha da média, âncoras reais, escolha por motivo,
+  teste da média (diferir em 4 de 5 pontos), gesto à mão e detector antes de mostrar. Entrou na `direcao`, na
+  `pagina`, na `marca` e no júri ("compare com a média").
+- Nova avaliação `pagina-original`. Com o diretor: 2, 2 e 3 sinais. Sem: 8, 3 e 4.
+
 ## 1.2.0 (01/12/2026)
 - **Nota de 0 a 100.** `auditoria/scripts/nota.mjs` abre a página no navegador (390, 360, 1440 e movimento
   reduzido) e mede 8 categorias com limites da WCAG 2.2 e dos Core Web Vitals (`auditoria/CRITERIOS.md`).

@@ -21,6 +21,7 @@ import { tmpdir } from 'node:os';
 import { createServer } from 'node:http';
 import { extname as ext } from 'node:path';
 import { verificar } from './lint.mjs';
+import { sinaisDeIA, faixaIA, regrasDosSinais } from './cara-de-ia.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 
@@ -32,9 +33,9 @@ export const CATEGORIAS = {
   leitura: { peso: 15, nome: 'Leitura e contraste' },
   acesso: { peso: 15, nome: 'Acessibilidade' },
   sistema: { peso: 10, nome: 'Sistema visual' },
-  desempenho: { peso: 10, nome: 'Desempenho' },
+  desempenho: { peso: 5, nome: 'Desempenho' },
   acabamento: { peso: 10, nome: 'Acabamento técnico' },
-  tiques: { peso: 10, nome: 'Tiques e verdade' },
+  ia: { peso: 15, nome: 'Cara de IA e tiques' },
 };
 
 // Eixos do júri (RUBRICA.md), nota 1 a 5. Somam 100.
@@ -225,7 +226,7 @@ const faixaLinear = (v, bom, ruim) => v == null ? null : bom < ruim ? (v <= bom 
 const fracao = (a, b) => b ? a / b : null;
 
 export function avaliar(m) {
-  const { cel, cel360, pc, foco, escondido, perf, bytes, pedidos, erros, lint } = m;
+  const { cel, cel360, pc, foco, escondido, perf, bytes, pedidos, erros, lint, ia } = m;
   const itens = []; const travas = [];
   const item = (cat, id, valor, peso, detalhe) => { if (valor == null) return; itens.push({ cat, id, valor: Math.max(0, Math.min(1, valor)), peso, detalhe }); };
 
@@ -299,8 +300,13 @@ export function avaliar(m) {
   // o que já foi medido no navegador (título, alt, superfícies, fontes) não conta duas vezes
   const jaMedido = new Set(['tokens', 'familias', 'superficies', 'semantica', 'img-sem-alt']);
   const falhas = lint.filter(x => x.nivel === 'FALHA' && !jaMedido.has(x.id)), avisos = lint.filter(x => x.nivel === 'AVISO' && !jaMedido.has(x.id));
-  item('tiques', 'falhas', faixaLinear(falhas.length, 0, 5), 3, `${falhas.length} FALHA(s) do verificador${falhas.length ? ': ' + [...new Set(falhas.map(f => f.id))].join(', ') : ''}`);
-  item('tiques', 'avisos', faixaLinear(avisos.length, 0, 12), 1, `${avisos.length} AVISO(s)`);
+  const sinais = ia?.sinais || [];
+  item('ia', 'cara-de-ia', faixaLinear(sinais.length, 0, 4), 4, `${sinais.length} sinal(is) de cara de IA (${faixaIA(sinais.length)})${sinais.length ? ': ' + sinais.map(x => x.id).join(', ') : ''}`);
+  const regrasIA = regrasDosSinais();
+  for (const x of sinais) itens.push({ cat: 'ia', id: 'sinal-' + x.id, valor: null, peso: 0, detalhe: `cara de IA, ${x.id}: ${x.detalhe} (regra ${regrasIA[x.id]})` });
+  if (sinais.length >= 4) travas.push(`cara de IA forte (${sinais.length} sinais)`);
+  item('ia', 'falhas', faixaLinear(falhas.length, 0, 5), 3, `${falhas.length} FALHA(s) do verificador${falhas.length ? ': ' + [...new Set(falhas.map(f => f.id))].join(', ') : ''}`);
+  item('ia', 'avisos', faixaLinear(avisos.length, 0, 12), 1, `${avisos.length} AVISO(s)`);
   // número sem fonte só o júri confirma: o verificador avisa (metrica-suspeita) e a trava vem do juri.json
 
   // nota por categoria
@@ -344,7 +350,9 @@ export function relatorio(r, alvo) {
   const perdas = r.itens.filter(i => i.valor != null && i.valor < 1).sort((a, b) => (1 - b.valor) * b.peso * CATEGORIAS[b.cat].peso - (1 - a.valor) * a.peso * CATEGORIAS[a.cat].peso);
   L.push('', '## Onde a nota cai (em ordem de pontos perdidos)', '');
   for (const i of perdas.slice(0, 10)) L.push(`- **${CATEGORIAS[i.cat].nome}**: ${i.detalhe}`);
-  const olhar = r.itens.filter(i => i.valor == null && i.detalhe);
+  const sinais = r.itens.filter(i => i.id.startsWith('sinal-'));
+  if (sinais.length) { L.push('', `## Cara de IA (${sinais.length} sinal(is); 4 ou mais travam a nota)`, ''); for (const i of sinais) L.push(`- ${i.detalhe.replace(/^cara de IA, /, '')}`); }
+  const olhar = r.itens.filter(i => i.valor == null && i.detalhe && !i.id.startsWith('sinal-'));
   if (olhar.length) { L.push('', '## Para conferir no olho', ''); for (const i of olhar) L.push(`- ${i.detalhe}`); }
   if (r.final == null) L.push('', 'Falta o júri: chame o agente `critico` com os prints e `skills/critica/RUBRICA.md`, grave a resposta em juri.json e rode de novo com `--juri juri.json`.');
   return L.join('\n');
@@ -386,6 +394,7 @@ async function rodar(alvo, opc) {
     await pag.goto(url, { waitUntil: 'networkidle', timeout: 45000 });
     await pag.waitForTimeout(400);
     if (nome === 'cel') { m.perf = await desempenho(pag); html = await pag.content(); }
+    if (nome === 'pc') m.ia = await pag.evaluate(sinaisDeIA);
     m[nome] = await pag.evaluate(medir);
     if (nome === 'cel') m.foco = await focoVisivel(pag);
     if (opc.saida) {

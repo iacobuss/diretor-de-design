@@ -3,7 +3,7 @@ name: pagina
 description: Constrói sites e páginas com direção de arte - escolhe a estrutura pelo tipo de negócio, desenha a primeira tela antes do resto, aplica tokens, tipografia, cor, layout e o piso técnico (celular, acessibilidade, desempenho) e verifica no navegador. Use para criar, refazer ou melhorar site, landing, portfólio, loja ou seção.
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.3.0"
 ---
 
 # Página e site
@@ -19,7 +19,10 @@ Escreva em 10 linhas, mostre e só então codifique:
 - **Assinatura**: onde mora a única ousadia.
 - **Tokens**: cor, tipo, escala, espaço, raio, movimento (do `DESIGN.md`).
 - **Ritmo**: quais seções são densas e quais respiram.
-- Revise o plano contra o pedido: algum tique (`diretor-de-design/tiques.md`)? Tire um acessório.
+- **Ordem pela matéria**: a sequência vem do que o público precisa para decidir, nunca do molde herói, logos,
+  3 recursos, 1-2-3, depoimentos, 3 planos, FAQ, faixa final.
+- **Gesto à mão**: o elemento que só este projeto tem, e onde ele aparece.
+- Revise o plano contra a ficha da média e os sinais de `diretor-de-design/tiques.md`. Tire um acessório.
 
 ## 2. Primeira tela primeiro
 
@@ -66,8 +69,9 @@ favicon, imagem de compartilhamento (og:image 1200×630).
 ## 8. Verificar no navegador (sempre, antes de mostrar)
 
 Rode `node scripts/checar.mjs <url>` (nesta skill; precisa do Playwright): prints em 390, 360 e 1440, rolagem lateral,
-erros de console, imagens quebradas, alvos pequenos, foco, título e og:image. Depois **olhe os prints** e chame
-`critica` e `auditoria` (verificador do código). Corrija tudo que quebrar o piso.
+erros de console, imagens quebradas, alvos pequenos, foco, título e og:image. Rode também o detector de cara de IA
+(`auditoria/scripts/cara-de-ia.mjs`): com 2 sinais ou mais, corrija ou registre o motivo antes de mostrar.
+Depois **olhe os prints** e chame `critica` e `auditoria`. Corrija tudo que quebrar o piso.
 
 ## Arquivos desta skill
 

@@ -3,6 +3,7 @@ titulo: Sem rótulo em caixa alta acima de todo título
 impacto: MÉDIO
 tags: layout, tiques
 lint: rotulo-caixa-alta
+detector: rotulo-acima
 ---
 
 ## Sem rótulo em caixa alta acima de todo título

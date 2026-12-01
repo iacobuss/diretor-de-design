@@ -17,7 +17,10 @@ Lusion). Escrito em português do Brasil; responde na língua de quem pedir.
 - **Design que vende.** Estratégia, oferta, funil e redes sociais fazem parte do trabalho, com venda honesta.
 - **Nota de 0 a 100.** Metade medida no navegador (celular, contraste, acessibilidade, desempenho, com limites da
   WCAG e do Google), metade dada por um júri independente com rubrica. Defeito grave trava a nota em 69.
-- **Verificável.** 49 regras com errado e certo, um verificador que aponta `arquivo:linha` e um gancho que confere
+- **Contra a cara de IA.** Um detector mede no navegador os 21 sinais de "site feito por IA" (fonte padrão, roxo
+  do Tailwind, herói centralizado com selo, cartões de ícone, faixa de números...). Com 4 ou mais, a nota trava.
+  Antes de gerar, o diretor escreve a versão que qualquer gerador faria e entrega outra.
+- **Verificável.** 69 regras com errado e certo, um verificador que aponta `arquivo:linha` e um gancho que confere
   o código enquanto o agente escreve.
 - **Olho de fora.** Um crítico independente, que não viu o trabalho ser feito, dá nota e veredito.
 
@@ -36,7 +39,7 @@ Lusion). Escrito em português do Brasil; responde na língua de quem pedir.
 | `video` | Roteiro, quadros, vídeo com código (Remotion, HyperFrames) ou IA, som, vinheta de logo |
 | `redes-sociais` | Perfil, pilares, ganchos, carrossel, Reels, Stories, legendas, calendário, anúncios, criativos em PNG |
 | `critica` | Teste com pessoas do público, rubrica do júri (10 eixos), Nielsen, leis de UX, 9 passes de polimento |
-| `auditoria` | Nota de 0 a 100 medida no navegador, verificador automático + 49 regras, achados em `arquivo:linha` |
+| `auditoria` | Nota de 0 a 100 medida no navegador, detector de cara de IA, verificador automático + 69 regras, achados em `arquivo:linha` |
 
 | Agente | Para quê |
 |---|---|
@@ -89,6 +92,7 @@ O diretor guarda a memória de cada projeto na pasta `design/` do projeto: `perf
 ```bash
 node skills/auditoria/scripts/lint.mjs src/                             # verificador: arquivo:linha, FALHA/AVISO
 node skills/auditoria/scripts/nota.mjs index.html --saida notas/        # nota de 0 a 100, prints e relatório
+node skills/auditoria/scripts/cara-de-ia.mjs index.html                 # sinais de cara de IA (0-1 limpa, 4+ forte)
 node skills/pagina/scripts/checar.mjs http://localhost:3000             # prints 390/360/1440, rolagem lateral, console, foco
 node skills/redes-sociais/scripts/render-criativos.mjs posts.html out/  # cada [data-lamina] vira um PNG 1080×1350
 ```

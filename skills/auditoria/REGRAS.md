@@ -1,9 +1,10 @@
-# Regras do diretor de design (v1.2.0)
+# Regras do diretor de design (v1.3.0)
 
 > Gerado por `npm run build` a partir de `regras/`. Não edite à mão: edite a regra e rode o build.
 
-49 regras em 11 grupos, por impacto. As marcadas com **[lint]** são conferidas
-automaticamente por `scripts/lint.mjs` (desta skill); as outras pedem olho (crítica, teste com o público, navegador).
+69 regras em 12 grupos, por impacto. As marcadas com **[lint]** são conferidas
+automaticamente por `scripts/lint.mjs`; as marcadas com **[detector]**, pelo detector de cara de IA no navegador
+(`scripts/cara-de-ia.mjs`, também dentro de `scripts/nota.mjs`); as outras pedem olho (crítica, teste com o público, navegador).
 
 ## Índice
 
@@ -13,13 +14,14 @@ automaticamente por `scripts/lint.mjs` (desta skill); as outras pedem olho (crí
 | 2 | Verdade e direitos | CRÍTICO | `verdade-ia-honesta`, `verdade-nada-inventado`, `verdade-referencia-so-ideia`, `verdade-sem-marca-alheia` |
 | 3 | Acessibilidade | CRÍTICO | `a11y-alt`, `a11y-alvo`, `a11y-contraste`, `a11y-foco-visivel`, `a11y-sem-js`, `a11y-semantica`, `a11y-zoom` |
 | 4 | Ideia e direção | ALTO | `ideia-espelho`, `ideia-hipotese`, `ideia-tipo-de-negocio`, `ideia-uma-assinatura`, `ideia-uma-so` |
-| 5 | Marca e logo | ALTO | `marca-em-contexto`, `marca-pequeno`, `marca-simbolo-com-motivo`, `marca-uma-cor` |
-| 6 | Tipografia | ALTO | `tipo-duas-familias`, `tipo-escala`, `tipo-medida`, `tipo-sem-destaque-reflexo` |
-| 7 | Cor | ALTO | `cor-60-30-10`, `cor-cena-de-uso`, `cor-sem-gradiente-enfeite`, `cor-tokens` |
-| 8 | Layout e estrutura | MÉDIO-ALTO | `layout-numeracao-falsa`, `layout-primeira-tela`, `layout-ritmo`, `layout-sem-cartoes-iguais`, `layout-sem-rolagem-lateral`, `layout-sem-rotulo-acima` |
-| 9 | Movimento | MÉDIO | `movimento-interrompivel`, `movimento-reduzido`, `movimento-sem-transition-all`, `movimento-transform-opacity`, `movimento-um-momento` |
-| 10 | Texto de interface | MÉDIO | `texto-botao-diz-acao`, `texto-palavras-vazias` |
-| 11 | Acabamento | BAIXO-MÉDIO | `detalhe-estados`, `detalhe-sem-emoji-icone`, `detalhe-setas`, `detalhe-superficies` |
+| 5 | Contra a cara de IA | ALTO | `ia-borda-lateral`, `ia-brilho-colorido`, `ia-escuro-cinza`, `ia-estrutura-pela-materia`, `ia-faixa-de-numeros`, `ia-fonte-padrao`, `ia-heroi-centralizado`, `ia-imagem-gerada`, `ia-logo-generico`, `ia-passos-123`, `ia-primeira-ideia`, `ia-referencia-nao-adjetivo`, `ia-roxo-padrao`, `ia-segunda-moda`, `ia-selo-acima-do-titulo`, `ia-titulo-em-fragmentos`, `ia-travessao`, `ia-tudo-em-cartao`, `ia-um-gesto-a-mao`, `ia-vidro` |
+| 6 | Marca e logo | ALTO | `marca-em-contexto`, `marca-pequeno`, `marca-simbolo-com-motivo`, `marca-uma-cor` |
+| 7 | Tipografia | ALTO | `tipo-duas-familias`, `tipo-escala`, `tipo-medida`, `tipo-sem-destaque-reflexo` |
+| 8 | Cor | ALTO | `cor-60-30-10`, `cor-cena-de-uso`, `cor-sem-gradiente-enfeite`, `cor-tokens` |
+| 9 | Layout e estrutura | MÉDIO-ALTO | `layout-numeracao-falsa`, `layout-primeira-tela`, `layout-ritmo`, `layout-sem-cartoes-iguais`, `layout-sem-rolagem-lateral`, `layout-sem-rotulo-acima` |
+| 10 | Movimento | MÉDIO | `movimento-interrompivel`, `movimento-reduzido`, `movimento-sem-transition-all`, `movimento-transform-opacity`, `movimento-um-momento` |
+| 11 | Texto de interface | MÉDIO | `texto-botao-diz-acao`, `texto-palavras-vazias` |
+| 12 | Acabamento | BAIXO-MÉDIO | `detalhe-estados`, `detalhe-sem-emoji-icone`, `detalhe-setas`, `detalhe-superficies` |
 
 ---
 
@@ -487,7 +489,461 @@ Referência: Anton Repponen; Haviv (a uma ideia)
 
 ---
 
-# 5. Marca e logo
+# 5. Contra a cara de IA
+
+**Impacto:** ALTO. O gerador puxa para a média: as mesmas fontes, o roxo, o herói centralizado, os cartões com ícone. O público percebe em segundos e confia menos. Cada escolha precisa de motivo.
+
+## `ia-borda-lateral` Sem cartão com borda colorida de um lado só [lint] [detector]
+
+**Impacto: MÉDIO**
+
+Não destaque cartões, citações ou avisos com uma borda grossa colorida só na esquerda ou no topo.
+
+**Por quê:** Um designer ouvido por Adrian Krebs disse que a borda colorida na esquerda é quase tão certeira para reconhecer design de IA quanto o travessão é para reconhecer texto de IA.
+
+**Errado:**
+
+```
+.destaque { border-left: 4px solid #8B5CF6; border-radius: 8px; }
+```
+
+**Certo:**
+
+```
+.destaque { font-size: 1.25rem; }  /* destaque pela tipografia ou pelo lugar na página */
+```
+
+Referência: Adrian Krebs, design slop (2026)
+
+## `ia-brilho-colorido` Sem brilho colorido em volta das coisas [lint] [detector]
+
+**Impacto: MÉDIO**
+
+Nada de sombra colorida grande (glow) em botões, cartões ou títulos. Sombra, quando existe, é neutra e explica a profundidade.
+
+**Por quê:** O brilho roxo ou azul virou a assinatura do herói escuro gerado por IA. Não organiza nada e deixa a página com cara de demonstração.
+
+**Errado:**
+
+```
+box-shadow: 0 10px 40px rgba(99, 102, 241, .55);
+```
+
+**Certo:**
+
+```
+box-shadow: 0 1px 2px rgb(0 0 0 / .12);  /* ou nenhuma: separe por espaço e cor de fundo */
+```
+
+Referência: Adrian Krebs, design slop (2026); 925 Studios, AI slop fonts and gradients (2026)
+
+## `ia-escuro-cinza` Escuro só por motivo, e nunca com corpo cinza médio [detector]
+
+**Impacto: ALTO**
+
+Fundo quase preto só quando a cena de uso pede (noite, mídia, imersão) e está escrito no `DESIGN.md`. No escuro, o corpo do texto tem contraste alto, não cinza médio.
+
+**Por quê:** "Modo escuro permanente com texto cinza e rótulos em caixa alta" é um dos padrões do levantamento de páginas geradas. Para muitos públicos, escuro com vermelho ou neon lê como terror ou balada, não como confiança.
+
+**Errado:**
+
+```
+body { background: #0B0B12; } p { color: #8A8A99; }
+```
+
+**Certo:**
+
+```
+/* padaria de dia, gente na rua no celular: fundo claro de papel, texto quase preto */
+```
+
+Referência: Adrian Krebs (2026); regra publico-tres-gostos deste repositório
+
+## `ia-estrutura-pela-materia` A ordem das seções vem do negócio, não do template
+
+**Impacto: ALTO**
+
+Não use a sequência herói, logos, três recursos, 1-2-3, depoimentos, três planos, perguntas e faixa final. Monte a ordem pelo que o público precisa ver para decidir, com o material real que existe.
+
+**Por quê:** O estudo com 73 sites feitos com IA achou 6 formatos cobrindo 88% das páginas. A ordem de template é o que faz páginas diferentes parecerem a mesma.
+
+**Errado:**
+
+```
+Herói → logos → 3 recursos → como funciona → depoimentos → preços → FAQ → CTA
+```
+
+**Certo:**
+
+```
+Padaria: foto do pão e horário → cardápio do dia com preço → onde fica e como chegar → separar no WhatsApp
+```
+
+Referência: Boussioux, Zhao e Cho (arXiv 2609.38183, 2026); InterfaceKit (2026)
+
+## `ia-faixa-de-numeros` Sem faixa de números grandes lado a lado [detector]
+
+**Impacto: ALTO**
+
+Não monte uma faixa com três ou quatro números grandes ("10k+", "99%", "24/7"). Um número entra quando é real, tem fonte e muda a decisão, e aparece junto do que ele prova.
+
+**Por quê:** A faixa de números é um formato de template e, na maior parte das vezes, os números são inventados ou vagos. O público já desconfia: 58% confiam menos no que acham que foi feito por IA.
+
+**Errado:**
+
+```
+<div class="stats"><b>10k+</b> usuários <b>99%</b> satisfação <b>24/7</b> suporte</div>
+```
+
+**Certo:**
+
+```
+<p>Em 2025 fizemos 312 bolos de casamento (pedidos registrados na planilha da loja).</p>
+```
+
+Referência: Adrian Krebs (2026); InterfaceKit (2026); pesquisa Kinsta/Propeller com 1.008 consumidores (2026), citada por Humbl Design
+
+## `ia-fonte-padrao` Não use a fonte que todo gerador escolhe [lint] [detector]
+
+**Impacto: ALTO**
+
+Título e corpo não podem ser Inter, Roboto, Arial, Helvetica, Open Sans, Lato, Poppins, Montserrat ou a fonte do sistema por omissão. Também conta a "segunda moda": Space Grotesk, Geist, Instrument Serif, Playfair Display com Cormorant, DM Sans, Plus Jakarta Sans, Satoshi, Manrope. Pode usar uma delas só com motivo escrito no `DESIGN.md` que venha do público ou da ideia.
+
+**Por quê:** A letra é a primeira coisa que dá voz. A fonte padrão diz "ninguém escolheu". O guia da Anthropic chama isso de convergência para a média: o modelo repete o que é mais comum nos dados. Quando uma fonte é proibida, a próxima mais provável toma o lugar; por isso a lista inclui a segunda moda.
+
+**Errado:**
+
+```
+font-family: Inter, system-ui, sans-serif;  /* título e corpo */
+```
+
+**Certo:**
+
+```
+/* DESIGN.md: título em Fraunces porque a padaria tem receita de família; corpo em Source Serif para leitura longa do cardápio */
+--fonte-titulo: "Fraunces", serif;
+```
+
+Referência: Anthropic, Prompting for frontend aesthetics (out. 2025); Adrian Krebs, Scoring Show HN submissions for AI design patterns (abr. 2026); Boussioux, Zhao e Cho, arXiv 2609.38183 (Playfair 35% e Cormorant 17% dos títulos; Inter 50% do corpo em 73 sites feitos com IA)
+
+## `ia-heroi-centralizado` A primeira tela não é título, frase e dois botões no centro [detector]
+
+**Impacto: ALTO**
+
+No computador, a primeira tela não pode ser só título grande centralizado, frase e botões empilhados. Ela é composta pelo tipo de negócio: o produto, a foto, o trabalho ou o dado real ocupam espaço, e o texto se alinha a uma grade.
+
+**Por quê:** É o primeiro sinal da lista de quase todo designer que comentou sites gerados. A página vira um cartaz genérico que serviria a qualquer empresa.
+
+**Errado:**
+
+```
+<section style="text-align:center"><h1>…</h1><p>…</p><a>Começar</a> <a>Ver demo</a></section>
+```
+
+**Certo:**
+
+```
+<section class="abertura">  <!-- foto do forno ocupando 60% à direita, título alinhado à esquerda, horário da fornada como prova -->
+```
+
+Referência: Adrian Krebs (2026); InterfaceKit, Why AI-generated websites all look the same (2026); regards.design (2026)
+
+## `ia-imagem-gerada` Imagem gerada nunca finge ser real
+
+**Impacto: CRÍTICO**
+
+Foto de pessoa, lugar, produto ou trabalho é real. Imagem gerada só para clima ou ilustração, com estilo próprio e sem fingir documento. Confira mãos, texto, reflexos e fundo.
+
+**Por quê:** No estudo da NN/g, imagens geradas não perderam para banco de imagem quando ninguém percebeu, mas quem suspeitou de IA deu nota menor à página. A Pentagram enfrentou uma onda de críticas por usar imagem gerada num site do governo americano.
+
+**Errado:**
+
+```
+Foto gerada da "equipe sorrindo" numa clínica.
+```
+
+**Certo:**
+
+```
+Fotos da equipe real, ou nenhuma pessoa e o espaço real bem fotografado.
+```
+
+Referência: NN/g, AI-generated images can perform as well as stock photography (ago. 2026); Creative Bloq, Paula Scher on the backlash (dez. 2024)
+
+## `ia-logo-generico` Logo sem os clichês de gerador
+
+**Impacto: ALTO**
+
+O logo não pode ser redemoinho, anel brilhante, globo, folha genérica, onda (swoosh), monograma num círculo com degradê ou letra em 3D com bisel. Precisa funcionar em 16 px, numa cor só e em vetor.
+
+**Por quê:** Esses símbolos aparecem em milhares de marcas geradas e não dizem nada do negócio. A Fast Company chamou a onda de vórtices e anéis brilhantes de "marca por autocompletar".
+
+**Errado:**
+
+```
+Esfera roxa com brilho e uma letra no meio.
+```
+
+**Certo:**
+
+```
+Um sinal que nasce da ideia da marca e passa nos testes da skill marca (16 px, uma cor, espelho).
+```
+
+Referência: Fast Company (jan. 2026); Sinton Agency, How to spot an AI designed logo (2026)
+
+## `ia-passos-123` Sem "como funciona" em 1, 2, 3 por reflexo [detector]
+
+**Impacto: MÉDIO**
+
+Só numere passos quando o processo é real e a pessoa precisa segui-lo. "Crie sua conta, conecte, relaxe" não é processo.
+
+**Por quê:** A seção 1-2-3 aparece em quase toda página gerada e quase nunca ensina nada. Ocupa uma tela inteira para dizer "é fácil".
+
+**Errado:**
+
+```
+1. Crie sua conta  2. Conecte  3. Relaxe
+```
+
+**Certo:**
+
+```
+Se o processo importa, mostre-o de verdade: o print de cada etapa, o tempo real e o que a pessoa recebe no fim.
+```
+
+Referência: Adrian Krebs (2026); regards.design (2026)
+
+## `ia-primeira-ideia` A primeira ideia é a da média: gere três e descarte a mais provável
+
+**Impacto: ALTO**
+
+Antes de fixar título, paleta ou primeira tela, escreva três versões bem diferentes. Descarte a que qualquer
+gerador escreveria primeiro e escolha entre as outras duas pelo público. Se rodou duas vezes e saiu a mesma
+coisa, essa é a resposta da média, não a sua.
+
+**Por quê:** Em teste com 6 páginas geradas para a mesma barbearia, com e sem o diretor, 4 abriram com
+"Corte na régua. Sem enrolação." (ou quase) e 5 usaram quase-preto, osso e vermelho. As regras tiraram os
+vícios visíveis, mas não a convergência: a frase e a paleta mais prováveis voltaram em toda rodada.
+
+**Errado:**
+
+```
+Título: "Corte na régua. Sem enrolação." Paleta: #14110F, osso, vermelho.
+```
+
+**Certo:**
+
+```
+Três títulos: o bordão (descartado), o horário da casa, o nome do barbeiro com o que ele faz melhor.
+Paleta tirada da fachada real, com o motivo escrito no DESIGN.md.
+```
+
+Referência: eval `pagina-original` (dez. 2026); Anthropic, "distributional convergence"
+
+## `ia-referencia-nao-adjetivo` Comece por referências reais, nunca por adjetivos
+
+**Impacto: CRÍTICO**
+
+Antes de gerar qualquer página ou marca, tenha de 3 a 6 referências reais (sites, peças, fotos do mundo do público) com o motivo de cada uma. "Limpo, moderno, profissional" não é pedido de design.
+
+**Por quê:** Sem âncora concreta, o modelo cai na média: é o que o estudo da Universidade de Washington chama de homogeneização. O remédio que eles propõem é atrito produtivo: referência, paleta e "com o que não pode parecer" antes de gerar.
+
+**Errado:**
+
+```
+"Faz um site moderno e clean para a clínica."
+```
+
+**Certo:**
+
+```
+"Referências: a sinalização do metrô de Lisboa (clareza), o cardápio da padaria X (calor). Não pode parecer: app de banco, template de SaaS."
+```
+
+Referência: Shin, Gao, Pang, Lee, Reinecke e Tseng, Interrogating Design Homogenization in Web Vibe Coding (arXiv 2603.13036, 2026); Boussioux, Zhao e Cho (arXiv 2609.38183, 2026)
+
+## `ia-roxo-padrao` Não use roxo e índigo por omissão [lint] [detector]
+
+**Impacto: ALTO**
+
+O acento da marca não pode ser roxo, índigo ou violeta (matiz de 235 a 290) a menos que a marca já seja roxa ou o público pede roxo, com motivo escrito. Valores de template como `#6366F1`, `#8B5CF6`, `#667EEA` e `#764BA2` são sempre falha.
+
+**Por quê:** O `bg-indigo-500` do Tailwind UI virou o botão de milhões de sites, e os modelos aprenderam com eles. Adam Wathan, criador do Tailwind, pediu desculpas em público por isso em agosto de 2025. Roxo sem motivo lê como "app gerado", não como marca.
+
+**Errado:**
+
+```
+.botao { background: linear-gradient(135deg, #6366F1, #8B5CF6); }
+```
+
+**Certo:**
+
+```
+/* cor tirada do mundo do público: o azulejo da fachada da padaria */
+--cor-acento: #1F5A8C;
+```
+
+Referência: Adam Wathan (Tailwind), post de 07/08/2025; Anthropic, Improving frontend design through skills (nov. 2025); Booplex, Why every AI-built website is purple (2026)
+
+## `ia-segunda-moda` Não troque um padrão pelo próximo da fila
+
+**Impacto: ALTO**
+
+Proibir Inter e roxo não basta: o modelo pula para Space Grotesk, verde "seguro", âmbar, creme com terracota ou preto com acento ácido. Toda escolha de fonte, cor e layout precisa de um motivo que venha do público ou da ideia, escrito no `DESIGN.md`.
+
+**Por quê:** Quem mediu viu isso acontecer: com a primeira lista proibida, a segunda moda aparece. Escolha por motivo quebra a fila; lista de proibições sozinha só a empurra.
+
+**Errado:**
+
+```
+Trocar Inter por Space Grotesk "porque Inter é coisa de IA".
+```
+
+**Certo:**
+
+```
+"Título em Archivo Black porque o público lê placa de oficina; o peso lembra a pintura da fachada."
+```
+
+Referência: Anthropic, cookbook de estética de frontend (2025: o modelo ainda converge em Space Grotesk); Solo Design (2026: verde seguro depois do índigo)
+
+## `ia-selo-acima-do-titulo` Sem selo em forma de pílula acima do título [detector]
+
+**Impacto: MÉDIO**
+
+Nada de pílula do tipo "✨ Novo: …" acima do título principal. Se há novidade real, ela é o título ou uma linha da frase.
+
+**Por quê:** O selo acima do h1 é um dos padrões medidos em páginas geradas. Ele empurra o título para baixo e repete o que o título deveria dizer.
+
+**Errado:**
+
+```
+<span class="badge">✨ Novo: IA que organiza suas contas</span>
+<h1>…</h1>
+```
+
+**Certo:**
+
+```
+<h1>Agora o app separa as contas da casa sozinho</h1>
+```
+
+Referência: Adrian Krebs (2026)
+
+## `ia-titulo-em-fragmentos` Título é uma frase, não três fragmentos com ponto [lint] [detector]
+
+**Impacto: MÉDIO**
+
+Não escreva títulos como "Rápido. Simples. Seguro." ou "Construa mais rápido. Entregue melhor.". Escreva uma frase com um fato do negócio.
+
+**Por quê:** Fragmentos de efeito são o jeito de escrever dos geradores e não dizem nada que o concorrente não diga. A 925 Studios chama de texto sem peso.
+
+**Errado:**
+
+```
+<h2>Rápido. Simples. Seguro.</h2>
+```
+
+**Certo:**
+
+```
+<h2>O pão sai às 6h e às 16h, e acaba cedo no sábado</h2>
+```
+
+Referência: 925 Studios, AI slop fonts and gradients (2026); Solo Design, AI design slop (2026)
+
+## `ia-travessao` Travessão com moderação no texto da página [detector]
+
+**Impacto: BAIXO-MÉDIO**
+
+No texto de marketing, use ponto, vírgula ou dois-pontos. Mais de dois travessões numa página curta é sinal de texto gerado.
+
+**Por quê:** O travessão virou o tique mais reconhecido do texto de IA. Quem lê percebe, e a confiança cai junto.
+
+**Errado:**
+
+```
+Tudo o que você precisa — em um só lugar — sem complicação.
+```
+
+**Certo:**
+
+```
+Tudo num lugar só. Sem planilha.
+```
+
+Referência: Adrian Krebs (2026); Solo Design (2026)
+
+## `ia-tudo-em-cartao` Nem tudo é cartão [detector]
+
+**Impacto: MÉDIO**
+
+Use cartão só para o que é uma unidade (um produto, um post). Seções, textos e listas se separam por espaço, linha ou grade. Cartão dentro de cartão é falha.
+
+**Por quê:** Caixas arredondadas com borda fina e sombra suave em tudo tiram a hierarquia: tudo pesa igual. É o visual dos componentes padrão (shadcn/ui) sem personalizar.
+
+**Errado:**
+
+```
+<div class="card"><div class="card">Texto</div></div>  <!-- 14 caixas iguais na página -->
+```
+
+**Certo:**
+
+```
+<section>  <!-- título, texto e uma lista; o único cartão é o do produto, porque o produto é uma unidade -->
+```
+
+Referência: regards.design (2026); Adrian Krebs (2026); Developers Digest (2026)
+
+## `ia-um-gesto-a-mao` Toda peça tem algo que nenhum gerador faria
+
+**Impacto: ALTO**
+
+Cada página ou marca precisa de pelo menos um elemento que só existe neste projeto: foto própria, letra desenhada, um dado real, um material do mundo do cliente, uma imperfeição escolhida. Escreva qual é no `DESIGN.md`.
+
+**Por quê:** Designers de estúdios grandes dizem o mesmo: com a ferramenta ao alcance de todos, quem diferencia é o gosto e o ofício. Emily Oberman (Pentagram) aposta no imperfeito; Brian Collins diz que a IA não tem discernimento.
+
+**Errado:**
+
+```
+Tudo da página saiu do gerador, inclusive a imagem.
+```
+
+**Certo:**
+
+```
+"O gesto: o horário da fornada escrito à mão pela dona, digitalizado, no topo."
+```
+
+Referência: Fast Company, The biggest brand trends coming in 2026 (Oberman, Hall, Smith); Design Week, How is COLLINS using AI? (2025)
+
+## `ia-vidro` Sem vidro e desfoque como enfeite [detector]
+
+**Impacto: MÉDIO**
+
+`backdrop-filter: blur` só onde há conteúdo real passando por baixo (um menu fixo sobre fotos). Cartões de vidro em fundo liso são falha.
+
+**Por quê:** O vidro é um dos padrões que o levantamento de 1.590 páginas usa para marcar design gerado. Em fundo liso ele não mostra nada e custa desempenho no celular.
+
+**Errado:**
+
+```
+.cartao { background: rgba(255,255,255,.04); backdrop-filter: blur(10px); }
+```
+
+**Certo:**
+
+```
+.cartao { background: var(--cor-papel); }  /* superfície sólida, com papel na hierarquia */
+```
+
+Referência: Adrian Krebs (2026); regards.design, How to make a website look less vibe coded (2026)
+
+---
+
+# 6. Marca e logo
 
 **Impacto:** ALTO. O sinal vive anos e em todo tamanho. Testes simples evitam refazer a identidade depois.
 
@@ -581,7 +1037,7 @@ Referência: Chermayeff & Geismar & Haviv
 
 ---
 
-# 6. Tipografia
+# 7. Tipografia
 
 **Impacto:** ALTO. Tipo é a maior parte do que se vê numa página. Hierarquia e leitura vêm dele.
 
@@ -651,7 +1107,7 @@ p{max-width:65ch;font-size:clamp(1rem,.95rem + .3vw,1.125rem);line-height:1.5}
 
 Referência: Bringhurst, The Elements of Typographic Style
 
-## `tipo-sem-destaque-reflexo` Sem palavra destacada por reflexo [lint]
+## `tipo-sem-destaque-reflexo` Sem palavra destacada por reflexo [lint] [detector]
 
 **Impacto: MÉDIO**
 
@@ -675,7 +1131,7 @@ Referência: Hallmark; Impeccable craft-floor
 
 ---
 
-# 7. Cor
+# 8. Cor
 
 **Impacto:** ALTO. Cor organiza a atenção e carrega a marca. Usada demais, vira ruído; sem sistema, vira bagunça.
 
@@ -723,7 +1179,7 @@ Clínica infantil em fundo claro, foto real, um tom quente de acento.
 
 Referência: Impeccable (cena antes do tema)
 
-## `cor-sem-gradiente-enfeite` Sem gradiente e texto em gradiente de enfeite [lint]
+## `cor-sem-gradiente-enfeite` Sem gradiente e texto em gradiente de enfeite [lint] [detector]
 
 **Impacto: MÉDIO**
 
@@ -769,7 +1225,7 @@ Referência: Design tokens (W3C Design Tokens CG)
 
 ---
 
-# 8. Layout e estrutura
+# 9. Layout e estrutura
 
 **Impacto:** MÉDIO-ALTO. A ordem e o espaço decidem o que a pessoa vê primeiro e se ela chega à ação.
 
@@ -839,7 +1295,7 @@ Seção de trabalhos densa seguida de uma frase grande sozinha.
 
 Referência: Gestalt (proximidade); Hallmark (80 palavras)
 
-## `layout-sem-cartoes-iguais` Sem a grade de cartões iguais por padrão
+## `layout-sem-cartoes-iguais` Sem a grade de cartões iguais por padrão [detector]
 
 **Impacto: MÉDIO**
 
@@ -883,7 +1339,7 @@ Título com clamp() e quebra; grades com minmax(0,1fr).
 
 Referência: checar.mjs (skill pagina)
 
-## `layout-sem-rotulo-acima` Sem rótulo em caixa alta acima de todo título [lint]
+## `layout-sem-rotulo-acima` Sem rótulo em caixa alta acima de todo título [lint] [detector]
 
 **Impacto: MÉDIO**
 
@@ -907,7 +1363,7 @@ Referência: Impeccable (eyebrows); Hallmark
 
 ---
 
-# 9. Movimento
+# 10. Movimento
 
 **Impacto:** MÉDIO. Movimento bom guia o olho e responde ao toque; movimento ruim cansa, pesa e exclui.
 
@@ -999,7 +1455,7 @@ Não anime width, height, top, left, margin ou padding. Use transform, opacity, 
 
 Referência: web.dev (animações de alto desempenho)
 
-## `movimento-um-momento` Um momento autoral, o resto calmo [lint]
+## `movimento-um-momento` Um momento autoral, o resto calmo [lint] [detector]
 
 **Impacto: MÉDIO**
 
@@ -1023,7 +1479,7 @@ Referência: Disney; estúdios premiados (WebGL como guarnição)
 
 ---
 
-# 10. Texto de interface
+# 11. Texto de interface
 
 **Impacto:** MÉDIO. Palavras são design. Botão vago e texto longo derrubam a ação principal.
 
@@ -1049,7 +1505,7 @@ O texto do botão descreve o resultado: "Chamar no WhatsApp", "Reservar mesa", n
 
 Referência: Nielsen; Vercel Web Interface Guidelines
 
-## `texto-palavras-vazias` Sem palavras vazias [lint]
+## `texto-palavras-vazias` Sem palavras vazias [lint] [detector]
 
 **Impacto: BAIXO**
 
@@ -1073,7 +1529,7 @@ Referência: Neumeier (onliness)
 
 ---
 
-# 11. Acabamento
+# 12. Acabamento
 
 **Impacto:** BAIXO-MÉDIO. O 1% a mais: estados e superfícies que ninguém pede e todo mundo sente.
 
@@ -1099,7 +1555,7 @@ Botão com "Enviando…", mensagem de sucesso e erro junto do campo.
 
 Referência: Impeccable (craft floor, estados)
 
-## `detalhe-sem-emoji-icone` Sem emoji como ícone [lint]
+## `detalhe-sem-emoji-icone` Sem emoji como ícone [lint] [detector]
 
 **Impacto: BAIXO**
 

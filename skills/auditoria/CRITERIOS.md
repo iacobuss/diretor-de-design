@@ -28,9 +28,9 @@ Os limites vêm de fontes públicas. Quando a fonte não dá número, vale o pad
 | Leitura e contraste | 15 | O que não se lê não vende. |
 | Acessibilidade | 15 | É lei em muitos lugares e amplia o público. |
 | Sistema visual | 10 | Poucas fontes, cores e tamanhos dão a cara de marca, não de colagem. |
-| Desempenho | 10 | A página lenta perde gente antes de aparecer. |
+| Desempenho | 5 | A página lenta perde gente antes de aparecer. Medido sem rede lenta, então pesa menos. |
 | Acabamento técnico | 10 | O link compartilhado no WhatsApp, a aba do navegador, o console. |
-| Tiques e verdade | 10 | São as falhas do verificador (`lint.mjs`): tiques de IA, `transition: all`, foco escondido. |
+| Cara de IA e tiques | 15 | Os sinais do detector (`cara-de-ia.mjs`) e as falhas do verificador (`lint.mjs`). A página que parece feita por gerador perde confiança. |
 
 ## Verificações
 
@@ -70,8 +70,9 @@ Os limites vêm de fontes públicas. Quando a fonte não dá número, vale o pad
 | | theme-color | presente | ausente | Vale meio peso |
 | | Imagens quebradas | nenhuma | alguma | |
 | | Erros no console e pedidos que falharam | 0 | 4 ou mais | |
-| Tiques | FALHAs do verificador | 0 | 5 ou mais | `REGRAS.md`. O que já foi medido no navegador não conta duas vezes |
-| | AVISOs do verificador | 0 | 12 ou mais | `REGRAS.md` |
+| Cara de IA | Sinais do detector (peso 4) | 0 | 4 ou mais | `cara-de-ia.mjs`, 21 sinais medidos no DOM e no estilo calculado (veja `diretor-de-design/tiques.md`) |
+| | FALHAs do verificador (peso 3) | 0 | 5 ou mais | `REGRAS.md`. O que já foi medido no navegador não conta duas vezes |
+| | AVISOs do verificador (peso 1) | 0 | 12 ou mais | `REGRAS.md` |
 
 Entre o bom e o ruim, a nota cai em linha reta. Uma verificação sem nada a medir (página sem imagem, sem
 formulário) fica fora da conta e não ganha ponto de graça.
@@ -88,6 +89,8 @@ defeito grave não se compensa com acabamento.
 - Nenhuma ação na primeira tela do celular.
 - Título com contraste abaixo de 3:1.
 - Erro de JavaScript na página.
+- Cara de IA forte: 4 sinais ou mais no detector. Um sinal escolhido de propósito sai da conta quando o motivo
+  está em "Exceções" no `DESIGN.md` e é tirado à mão; o detector não lê o `DESIGN.md`.
 - O júri pode acrescentar travas em `juri.json`. Por exemplo: número ou depoimento inventado, ou a palavra
   provável do público é ruim ("terror", "golpe", "barato", "infantil" quando não é infantil).
 
@@ -129,3 +132,5 @@ pessoas (`critica`, seção 1b). Nota medida alta com júri baixo quer dizer pá
 - Robert Bringhurst, *The Elements of Typographic Style* (medida de 45 a 75 caracteres).
 - Matthew Butterick, *Practical Typography* (medida e entrelinha): https://practicaltypography.com
 - Hallmark, de Nutlope (MIT): ideia de travas do piso e de juiz com eixos de 1 a 5.
+- Sinais de cara de IA: auditoria de 1.590 páginas de Adrian Krebs e as demais fontes de
+  `docs/pesquisa/04-cara-de-ia.md`.

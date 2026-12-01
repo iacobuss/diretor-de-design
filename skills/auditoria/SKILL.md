@@ -1,9 +1,9 @@
 ---
 name: auditoria
-description: Auditoria e nota de design de um site ou app - mede a página no navegador e dá nota de 0 a 100 por categoria (primeira tela, celular, contraste, acessibilidade, sistema visual, desempenho, acabamento, tiques), roda o verificador de código e devolve achados em arquivo:linha. Use quando pedirem "audita meu site", "dá uma nota", "quão bom está", "confere acessibilidade" ou antes de publicar.
+description: Auditoria e nota de design de um site ou app - mede a página no navegador e dá nota de 0 a 100 por categoria (primeira tela, celular, contraste, acessibilidade, sistema visual, desempenho, acabamento, cara de IA), roda o verificador de código e devolve achados em arquivo:linha. Use quando pedirem "audita meu site", "dá uma nota", "quão bom está", "confere acessibilidade" ou antes de publicar.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   argument-hint: <arquivo|pasta>
 ---
 
@@ -22,7 +22,8 @@ Quando pedirem nota ou "quão bom está", rode a nota medida e depois chame o j�
 2. Chame o agente `critico` com os prints e `design/PRODUCT.md`. Ele preenche a rubrica de `critica/RUBRICA.md`
    (10 eixos de 1 a 5) e devolve o juri.json.
 3. `node scripts/nota.mjs <alvo> --juri juri.json --saida design/notas/<data>` junta tudo: 40% medida e 60% júri.
-   Uma **trava** (rolagem lateral, nenhuma ação na primeira tela, erro de JS, número inventado) segura a nota em 69.
+   Uma **trava** (rolagem lateral, nenhuma ação na primeira tela, erro de JS, cara de IA forte, número inventado)
+   segura a nota em 69.
 4. Entregue a nota final e a faixa ("pronto para mostrar" é a partir de 85), as 3 maiores perdas e o que leva a
    nota a subir. Compare com a nota anterior em `design/notas/`, se houver.
 
@@ -95,4 +96,5 @@ as FALHAS na hora, sem bloquear (`hooks/hooks.json` na raiz do repositório).
 - `regras/`: uma regra por arquivo, com `regras/_secoes.md` (grupos e impacto) e `regras/_modelo.md` (para criar regras).
 - `scripts/lint.mjs`: o verificador.
 - `scripts/nota.mjs`: a nota medida no navegador (Playwright) e a nota final com o júri.
+- `scripts/cara-de-ia.mjs`: o detector de cara de IA (21 sinais no DOM; `--json`; sai com 1 a partir de 4 sinais).
 - `CRITERIOS.md`: cada verificação da nota, com peso, limite e fonte.

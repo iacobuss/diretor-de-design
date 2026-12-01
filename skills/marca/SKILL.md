@@ -3,7 +3,7 @@ name: marca
 description: Branding completo - estratégia, nome, logo (métodos e testes dos grandes estúdios), sistema de identidade (cor, tipo, imagem, voz), aplicações e apresentação em contexto, com o desenho do logo em SVG. Use para criar ou redesenhar marca, logo, identidade visual, manual de marca ou nome, e para perguntas sobre o que faz um logo ou uma marca bons.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Marca e logo
@@ -61,6 +61,7 @@ escolha 5, refine 3. Esboço em código: SVG à mão, `viewBox` quadrado, grade 
 | Estratégia | Justifique em uma frase a partir da uma ideia | A justificativa precisa de parágrafo |
 | Distinção | Coloque ao lado de 6 concorrentes | Some no meio deles |
 | Tempo | Seria bom daqui a 10 anos? | Depende de uma moda (gradiente, 3D, brilho) |
+| Cara de IA | Compare com os clichês de gerador (`diretor-de-design/tiques.md`) | Redemoinho, anel brilhante, globo, folha genérica, onda, monograma em círculo com degradê, letra 3D |
 | Contexto | Aplique em 6 peças reais | Funciona só solto no branco |
 | Leitura errada | Gire, inverta, olhe de longe | Forma indesejada, letra que lê outra coisa |
 | Originalidade | Busca reversa de imagem e no INPI | Parecido com marca existente |

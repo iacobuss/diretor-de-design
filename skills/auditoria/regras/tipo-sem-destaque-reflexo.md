@@ -3,6 +3,7 @@ titulo: Sem palavra destacada por reflexo
 impacto: MÉDIO
 tags: tipografia, tiques
 lint: palavra-destacada
+detector: palavra-destacada
 ---
 
 ## Sem palavra destacada por reflexo

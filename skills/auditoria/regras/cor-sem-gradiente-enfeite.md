@@ -3,6 +3,7 @@ titulo: Sem gradiente e texto em gradiente de enfeite
 impacto: MÉDIO
 tags: cor, tiques
 lint: gradiente
+detector: degrade
 ---
 
 ## Sem gradiente e texto em gradiente de enfeite

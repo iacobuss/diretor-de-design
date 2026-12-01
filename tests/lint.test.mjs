@@ -17,6 +17,12 @@ test('página ruim: acha as falhas principais', () => {
     assert.ok(ids.has(id), `deveria achar ${id}`);
 });
 
+test('página típica de IA: o verificador acha os padrões de IA no código', () => {
+  const ids = new Set(verificar([fx('nota/ia.html')], raiz).map(a => a.id));
+  for (const id of ['roxo-padrao', 'fonte-padrao', 'brilho-colorido', 'borda-lateral', 'titulo-em-fragmentos', 'palavras-vazias', 'emoji-icone'])
+    assert.ok(ids.has(id), `deveria achar ${id}`);
+});
+
 test('página boa: nenhum achado', () => {
   assert.deepEqual(verificar([fx('bom.html')], raiz), []);
 });

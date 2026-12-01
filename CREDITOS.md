@@ -21,4 +21,11 @@ Bruno Simon. Fontes e datas em `docs/pesquisa/02-mestres.md`. Marketing: Eugene 
 Documentação oficial de GSAP, Motion, Lenis, Three.js, React Three Fiber, Rive, dotLottie, Spline, Remotion,
 HyperFrames, MDN, Chrome Developers, caniuse e Mozilla Hacks. Lista em `docs/pesquisa/03-tecnologia-2026.md`.
 
+## Cara de IA
+Adrian Krebs (auditoria de 1.590 páginas e método de checagem no DOM); Boussioux, Zhao e Cho e Shin, Gao, Pang,
+Lee, Reinecke e Tseng (Universidade de Washington, atrito produtivo); Tridip Thrizu (checagem mecânica contra
+orientação escrita); Nielsen Norman Group; Fast Company e os estúdios ouvidos (Pentagram, Uncommon, JKR, Koto,
+Siegel+Gale, Cotton, Day Job); Brian Collins (COLLINS); o cookbook de estética de frontend da Anthropic.
+Fontes e datas em `docs/pesquisa/04-cara-de-ia.md`.
+
 Nenhum nome acima endossa este projeto.

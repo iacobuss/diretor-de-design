@@ -3,6 +3,7 @@ titulo: Sem palavras vazias
 impacto: BAIXO
 tags: texto
 lint: palavras-vazias
+detector: texto-generico
 ---
 
 ## Sem palavras vazias

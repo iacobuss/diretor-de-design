@@ -62,3 +62,33 @@ test('página ruim tira nota baixa, com travas e os achados certos', { skip: !te
   const zero = r.itens.filter(i => i.valor === 0).map(i => i.id);
   for (const id of ['sem-rolagem-lateral', 'alt', 'rotulos', 'titulo-visivel']) assert.ok(zero.includes(id), `esperava ${id} = 0`);
 });
+
+// ---- cara de IA
+import { SINAIS, regrasDosSinais } from '../skills/auditoria/scripts/cara-de-ia.mjs';
+import { existsSync } from 'node:fs';
+const CARA = join(RAIZ, 'skills/auditoria/scripts/cara-de-ia.mjs');
+
+test('todo sinal do detector aponta para uma regra que existe', () => {
+  const mapa = regrasDosSinais();
+  for (const id of SINAIS) {
+    assert.ok(mapa[id], `sinal ${id} sem regra (campo "detector" numa regra)`);
+    assert.ok(existsSync(join(RAIZ, 'skills/auditoria/regras', mapa[id] + '.md')), `regra ${mapa[id]} não existe`);
+  }
+});
+
+const sinais = arq => { try { return JSON.parse(execFileSync(process.execPath, [CARA, join(RAIZ, 'tests/fixtures/nota', arq), '--json'], { encoding: 'utf8', timeout: 120000 })); } catch (e) { return JSON.parse(e.stdout); } };
+
+test('página típica de IA acende o detector; página boa não', { skip: !temNavegador && 'sem Playwright' }, () => {
+  const ia = sinais('ia.html');
+  assert.equal(ia.faixa, 'forte');
+  const ids = ia.sinais.map(s => s.id);
+  for (const id of ['fonte-padrao', 'roxo-padrao', 'heroi-centralizado', 'selo-acima-do-titulo', 'cartoes-com-icone', 'faixa-de-numeros', 'texto-generico'])
+    assert.ok(ids.includes(id), `esperava o sinal ${id}`);
+  assert.ok(sinais('boa.html').total <= 1, 'a página boa não pode passar de 1 sinal');
+});
+
+test('nota trava em 69 com cara de IA forte', { skip: !temNavegador && 'sem Playwright' }, () => {
+  const r = rodar('ia.html');
+  assert.ok(r.travas.some(t => t.startsWith('cara de IA forte')));
+  assert.ok(r.medida <= 69);
+});
