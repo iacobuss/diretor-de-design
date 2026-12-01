@@ -1,0 +1,11 @@
+{
+  "name": "diretor-de-design",
+  "owner": { "name": "Tiago (iacobuss)" },
+  "plugins": [
+    {
+      "name": "diretor-de-design",
+      "source": "./",
+      "description": "Diretor de design (sócio) com 9 skills: diretor-de-design, briefing, referencias, direcao, marca, pagina, movimento, video, critica."
+    }
+  ]
+}

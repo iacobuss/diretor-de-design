@@ -1,0 +1,18 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Forno da Vila: teste do sinal</title>
+<style>
+body{margin:0;font-family:"Archivo",system-ui,sans-serif;background:#F3EBDD;color:#1E1A16}
+.g{display:grid;grid-template-columns:repeat(3,320px);gap:12px;padding:12px}
+.c{height:320px;background:#fff;display:grid;place-items:center;position:relative;overflow:hidden}
+.c small{position:absolute;left:12px;bottom:10px;font-size:12px;opacity:.6}
+.esc{background:#1E1A16;color:#F3EBDD}.kraft{background:#C9A57A}
+.nome{font-weight:900;font-size:40px;letter-spacing:-.02em;text-transform:uppercase;line-height:.9}
+.tams{display:flex;gap:18px;align-items:end}
+</style>
+<div class="g">
+ <div class="c"><img src="sinal.svg" width="180" alt=""><small>sinal grande</small></div>
+ <div class="c"><div class="tams"><img src="sinal.svg" width="16" alt=""><img src="sinal.svg" width="24" alt=""><span style="width:24px"></span><img src="sinal-pequeno.svg" width="16" alt=""><img src="sinal-pequeno.svg" width="24" alt=""><img src="sinal-pequeno.svg" width="32" alt=""></div><small>16 e 24 px: original (esq.) e versão pequena (dir.)</small></div>
+ <div class="c esc"><img src="sinal-branco.svg" width="140" alt=""><small>uma cor, invertido</small></div>
+ <div class="c kraft"><div style="display:flex;gap:14px;align-items:center"><img src="sinal.svg" width="80" alt=""><div class="nome">Forno<br>da Vila</div></div><small>no saco pardo</small></div>
+ <div class="c"><img src="sinal-preto.svg" width="140" alt=""><small>uma cor, preto</small></div>
+ <div class="c" style="background:#E9A23B"><div class="nome" style="font-size:56px">Pão<br>saindo<br>às 6h</div><small>tipo como imagem (cartaz)</small></div>
+</div></html>

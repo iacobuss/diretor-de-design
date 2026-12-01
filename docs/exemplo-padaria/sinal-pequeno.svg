@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Forno da Vila">
+  <!-- versão para 16–32 px: pão maior, dois cortes grossos (o teste do pequeno reprovou os três cortes finos) -->
+  <path d="M4 92V44a44 44 0 0 1 88 0v48z" fill="#1E1A16"/>
+  <ellipse cx="48" cy="64" rx="34" ry="20" fill="#E9A23B"/>
+  <path d="M33 72l11-16M53 72l11-16" stroke="#1E1A16" stroke-width="9" stroke-linecap="round"/>
+</svg>

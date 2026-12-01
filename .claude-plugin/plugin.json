@@ -1,0 +1,10 @@
+{
+  "name": "diretor-de-design",
+  "version": "1.0.0",
+  "description": "Um diretor de design que age como sócio: briefing, referências, direção, marca e logo, páginas, movimento, vídeo e crítica com régua de júri.",
+  "author": { "name": "Tiago (iacobuss)" },
+  "homepage": "https://github.com/iacobuss/diretor-de-design",
+  "repository": "https://github.com/iacobuss/diretor-de-design",
+  "license": "MIT",
+  "keywords": ["design", "branding", "logo", "web-design", "motion", "video", "critique", "portugues"]
+}
