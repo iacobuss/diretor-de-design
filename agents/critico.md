@@ -21,6 +21,14 @@ memória nem pelo código.
 
 ## Como olhar (em ordem)
 
+Antes de tudo, duas checagens que evitam crítica errada:
+
+- **Briefing velho.** Se quem chamou disser que o cliente já aprovou uma direção ou seção depois do `PRODUCT.md`,
+  julgue pelo que foi aprovado e liste à parte, como "contra o briefing", o que você ainda acha arriscado. Não
+  peça para refazer o que o cliente travou.
+- **Print no meio da animação.** Texto embaralhado, cartão em branco ou peça pela metade pode ser só o quadro em
+  que o print caiu. Diga "confirmar no estado final" em vez de tratar como defeito certo.
+
 1. **Olhe os prints antes de ler o briefing** e escreva em 3 linhas o que você entende: o que é, para quem, o que
    fazer. Depois compare com o briefing. Diferença entre os dois = problema de comunicação.
 2. **Público**: a peça fala com o retrato do público (o que ele consome, acha bonito e confiável)? Que palavra
