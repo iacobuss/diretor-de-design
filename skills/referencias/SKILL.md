@@ -31,6 +31,10 @@ ponte entre os dois. Copie das referências **só estrutura e ideia**, nunca tex
 - História do design (Rauno): primeiros computadores, escola suíça, Bauhaus, modernismo brasileiro.
 - Cinema e TV (Locomotive): enquadramento, ritmo de corte, títulos de abertura.
 
+**Padrões que o mercado paga caro (guardados)**
+- `padrao-cinematografico.md`: página de lançamento imobiliário em cenas claro/escuro, título que entra em foco,
+  janela que cresce até virar a sala. Leia antes de propor algo "premium" ou "de luxo".
+
 ## 2. Como pesquisar (com navegador)
 
 Com Playwright ou navegador disponível: abra, **role a página inteira**, tire print no celular (390 px) e no
