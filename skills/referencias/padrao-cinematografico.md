@@ -5,6 +5,13 @@ Fonte: vídeo enviado pelo Tiago em 03/12/2026, de uma página de lançamento im
 `docs/referencias/imobiliario-cinematografico/`. Muita gente acha esse estilo bonito e pagaria bem por ele: trate
 como **gosto do público comprador**, não como moda a evitar.
 
+## Para que serve (palavra do Tiago, 03/12/2026)
+
+Os vídeos são a **régua de qualidade de todo site modelo**, não um molde de imobiliária: "pegar uma ideia de como
+são os sites bem valorizados hoje". Antes de mostrar qualquer página, compare com eles: ela tem cenas (claro e
+escuro), um gesto que a pessoa lembra, imagem grande, pouco texto, movimento lento e caro, e algo que a pessoa
+**explora** com o dedo? Se a página parecer um template comum ao lado desses vídeos, ainda não está pronta.
+
 ## O que a página faz (em ordem)
 
 1. **Abertura de cinema.** Foto (ou render) do produto inteiro ao entardecer, céu azul profundo, janelas acesas.
