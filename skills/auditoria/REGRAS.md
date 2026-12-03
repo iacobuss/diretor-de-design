@@ -2,7 +2,7 @@
 
 > Gerado por `npm run build` a partir de `regras/`. Não edite à mão: edite a regra e rode o build.
 
-69 regras em 12 grupos, por impacto. As marcadas com **[lint]** são conferidas
+70 regras em 12 grupos, por impacto. As marcadas com **[lint]** são conferidas
 automaticamente por `scripts/lint.mjs`; as marcadas com **[detector]**, pelo detector de cara de IA no navegador
 (`scripts/cara-de-ia.mjs`, também dentro de `scripts/nota.mjs`); as outras pedem olho (crítica, teste com o público, navegador).
 
@@ -14,7 +14,7 @@ automaticamente por `scripts/lint.mjs`; as marcadas com **[detector]**, pelo det
 | 2 | Verdade e direitos | CRÍTICO | `verdade-ia-honesta`, `verdade-nada-inventado`, `verdade-referencia-so-ideia`, `verdade-sem-marca-alheia` |
 | 3 | Acessibilidade | CRÍTICO | `a11y-alt`, `a11y-alvo`, `a11y-contraste`, `a11y-foco-visivel`, `a11y-sem-js`, `a11y-semantica`, `a11y-zoom` |
 | 4 | Ideia e direção | ALTO | `ideia-espelho`, `ideia-hipotese`, `ideia-tipo-de-negocio`, `ideia-uma-assinatura`, `ideia-uma-so` |
-| 5 | Contra a cara de IA | ALTO | `ia-borda-lateral`, `ia-brilho-colorido`, `ia-escuro-cinza`, `ia-estrutura-pela-materia`, `ia-faixa-de-numeros`, `ia-fonte-padrao`, `ia-heroi-centralizado`, `ia-imagem-gerada`, `ia-logo-generico`, `ia-passos-123`, `ia-primeira-ideia`, `ia-referencia-nao-adjetivo`, `ia-roxo-padrao`, `ia-segunda-moda`, `ia-selo-acima-do-titulo`, `ia-titulo-em-fragmentos`, `ia-travessao`, `ia-tudo-em-cartao`, `ia-um-gesto-a-mao`, `ia-vidro` |
+| 5 | Contra a cara de IA | ALTO | `ia-borda-lateral`, `ia-brilho-colorido`, `ia-escuro-cinza`, `ia-estrutura-pela-materia`, `ia-faixa-de-numeros`, `ia-fonte-padrao`, `ia-heroi-centralizado`, `ia-imagem-gerada`, `ia-logo-generico`, `ia-passos-123`, `ia-primeira-ideia`, `ia-referencia-nao-adjetivo`, `ia-relogio-como-ideia`, `ia-roxo-padrao`, `ia-segunda-moda`, `ia-selo-acima-do-titulo`, `ia-titulo-em-fragmentos`, `ia-travessao`, `ia-tudo-em-cartao`, `ia-um-gesto-a-mao`, `ia-vidro` |
 | 6 | Marca e logo | ALTO | `marca-em-contexto`, `marca-pequeno`, `marca-simbolo-com-motivo`, `marca-uma-cor` |
 | 7 | Tipografia | ALTO | `tipo-duas-familias`, `tipo-escala`, `tipo-medida`, `tipo-sem-destaque-reflexo` |
 | 8 | Cor | ALTO | `cor-60-30-10`, `cor-cena-de-uso`, `cor-sem-gradiente-enfeite`, `cor-tokens` |
@@ -762,6 +762,37 @@ Antes de gerar qualquer página ou marca, tenha de 3 a 6 referências reais (sit
 ```
 
 Referência: Shin, Gao, Pang, Lee, Reinecke e Tseng, Interrogating Design Homogenization in Web Vibe Coding (arXiv 2603.13036, 2026); Boussioux, Zhao e Cho (arXiv 2609.38183, 2026)
+
+## `ia-relogio-como-ideia` O relógio não é a ideia: nada de página organizada por hora, dia ou etapa por reflexo
+
+**Impacto: ALTO**
+
+Não use o tempo como espinha da página por hábito: "um dia na casa" (7h, 10h, 14h), linha do tempo presa que
+anda com a rolagem, "dia 1, dia 10, dia 21", relógio ou sol na hora real, "aberto agora" como enfeite, hora da
+mensagem como detalhe de charme. Se o projeto anterior já usou tempo, este não usa. Tempo só entra quando é o
+produto (agenda, evento com programação, prazo de entrega que a pessoa precisa saber), e mesmo assim como
+informação, não como conceito.
+
+**Por quê:** O tempo é a "história" mais fácil de contar sobre qualquer negócio, por isso o modelo volta a ela
+sempre. Em três sites modelo seguidos (restaurante, clínica, loja de cerâmica), o diretor estruturou os três
+pelo relógio ou pelo calendário. O cliente percebeu sozinho: "todo site ele faz esse negócio de horário ou de
+dia". Uma ideia que se repete entre clientes deixa de ser ideia e vira assinatura do gerador.
+
+**Errado:**
+
+```
+Clínica: "Um dia na Solar", sol andando de 7h a 19h com a rolagem.
+Loja: "três semanas por caneca", carrossel dia 1 / dias 2 a 7 / dia 10 / dia 21.
+```
+
+**Certo:**
+
+```
+Loja: a ideia sai do produto (material, mão, cor, peso, uso), não do relógio.
+Antes de fixar o conceito, liste os conceitos dos últimos projetos e descarte o que repetir.
+```
+
+Referência: crítica do Tiago aos sites modelo do portfólio (dez. 2026); regra `ia-primeira-ideia`
 
 ## `ia-roxo-padrao` Não use roxo e índigo por omissão [lint] [detector]
 

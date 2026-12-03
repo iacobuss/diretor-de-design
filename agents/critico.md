@@ -34,6 +34,9 @@ Antes de tudo, duas checagens que evitam crítica errada:
 2. **Público**: a peça fala com o retrato do público (o que ele consome, acha bonito e confiável)? Que palavra
    alguém desse público diria em 5 segundos? Se for ruim ("terror", "golpe", "barato", "infantil"), é o problema nº 1.
 3. **Ideia**: há uma ideia só, com lógica interna? Passa no teste do espelho (trocando o nome serviria a outro)?
+   E no teste da repetição: se quem chamou mandar os conceitos dos projetos anteriores do mesmo cliente, a ideia
+   não pode repetir nenhum (o tique mais comum é o relógio: hora do dia, dia do processo, hora real na tela;
+   regra `ia-relogio-como-ideia`). Repetiu, o eixo `ideia` fica em no máximo 2.
 4. **Piso**: primeira tela com quem, o quê e ação; legível no celular; contraste; nada inventado; tiques de IA
    (rótulo acima do título, cartões iguais, gradiente, emoji, palavra destacada, "sobe e aparece").
 5. **Rubrica**: leia o `RUBRICA.md` da skill `critica` (quem chamou manda o caminho; se não mandou, procure com

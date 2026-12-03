@@ -92,6 +92,11 @@ para 2 ou 3. Mas três coisas voltaram em quase toda rodada, com e sem o diretor
   de novo, com outra roupa.
 - **A mesma paleta:** quase-preto `#14110F`, osso e um vermelho, em 5 das 6.
 
+Nos sites modelo do portfólio (dez. 2026) apareceu um quarto, de conceito: **o relógio como ideia**. Restaurante,
+clínica e loja saíram organizados por hora do dia, dia do processo ou hora real na tela. O cliente notou antes
+do crítico. Virou a regra `ia-relogio-como-ideia`: antes de fixar o conceito, liste os conceitos dos últimos
+projetos e descarte o que repetir.
+
 O remédio não é proibir mais uma frase: é a regra `ia-primeira-ideia`. Gere três versões, descarte a mais
 provável e escolha pelo público.
 
