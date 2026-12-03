@@ -49,3 +49,30 @@ como **gosto do público comprador**, não como moda a evitar.
 
 Imobiliária (o mais óbvio), Evento (escuro → claro como abertura de show), Tatuagem (o recorte que cresce sobre
 a pele). Não repetir o mesmo gesto em dois modelos (regra `ia-relogio-como-ideia`, mesmo princípio).
+
+## Segundo exemplo: o produto que se explora (03/12/2026)
+
+Outro vídeo do Tiago, também de lançamento imobiliário (`quadros-3-explorar.jpg`), divulgado como "site feito com
+um único prompt no Claude Code". Aqui o valor não é o ritmo de filme, é **entrar no produto**:
+
+1. **Fachada que responde.** A foto da torre ao anoitecer; ao passar o mouse (ou tocar) num andar, ele acende e
+   aparece um cartão: andar, tipologia, metragem, preço e selo "disponível / reservado".
+2. **Zoom até o andar.** Clicou, a câmera aproxima da fachada até aquele andar.
+3. **Planta em 3D cortada.** O apartamento aparece em perspectiva isométrica, sem teto, mobiliado, inclinando com
+   o mouse. Ao lado, painel escuro: "Apartamento 111", 248 m², suítes, vagas, preço, um parágrafo curto e a lista
+   numerada dos ambientes (living, cozinha, suíte, banho, home office, varanda). Botões "Ver fotos" e "Voltar à
+   fachada".
+4. **Tour por ambiente.** Fotos em tela cheia trocando com fusão lenta, nome do ambiente grande em serifa itálica
+   no canto e uma barra de abas embaixo com todos os ambientes.
+
+Por que vende: a pessoa **escolhe** em vez de só rolar. Fachada → andar → planta → sala é a visita ao decorado
+feita no sofá, e cada passo mostra um dado que o comprador quer (preço, metragem, disponibilidade).
+
+Como usar:
+- A navegação em camadas (todo → parte → detalhe) serve para qualquer produto com partes: loja (arara → peça →
+  provador), restaurante (salão → mesa), evento (mapa → setor → lugar), tatuagem (corpo → região → desenho).
+- Os renders desse exemplo são imagens geradas. Num site de cliente de verdade, use as imagens do cliente; num
+  modelo, marque "imagem ilustrativa". Nada de preço ou disponibilidade inventados sem a marca de fictício.
+- Celular: a fachada vira lista de andares tocável sobre a foto; a planta 3D gira com o dedo ou fica parada com
+  os ambientes numerados; o tour é um carrossel de tela cheia com as abas roláveis embaixo.
+- Camadas com "Voltar" sempre visível e o estado na URL (`#andar-11`), para o link poder ser mandado no WhatsApp.
