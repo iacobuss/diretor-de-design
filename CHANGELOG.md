@@ -1,5 +1,11 @@
 # Mudanças
 
+## 1.3.1 (11/12/2026)
+- **A fórmula da casa.** Regra `ia-formula-da-casa` (70 regras) e passo "Inventário da casa" no processo contra
+  a média: antes de um projeto novo, liste os gestos das últimas entregas (primeira tela, catálogo, galeria,
+  fechamento, ordem) e troque pelo menos 4. Veio de uma série de modelos que abriam todos com o nome gigante
+  sobre uma foto, abas com pílula, galeria "01 / 04" e balão de mensagem.
+
 ## 1.3.0 (01/12/2026)
 - **Contra a cara de IA.** Pesquisa com medições (Krebs, 1.590 páginas; Universidade de Washington, 73 sites com
   88% em 6 formatos), opiniões de designers (Collins, Oberman, Pentagram, JKR, Koto) e dados de confiança

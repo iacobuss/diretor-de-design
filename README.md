@@ -20,7 +20,7 @@ Lusion). Escrito em português do Brasil; responde na língua de quem pedir.
 - **Contra a cara de IA.** Um detector mede no navegador os 21 sinais de "site feito por IA" (fonte padrão, roxo
   do Tailwind, herói centralizado com selo, cartões de ícone, faixa de números...). Com 4 ou mais, a nota trava.
   Antes de gerar, o diretor escreve a versão que qualquer gerador faria e entrega outra.
-- **Verificável.** 69 regras com errado e certo, um verificador que aponta `arquivo:linha` e um gancho que confere
+- **Verificável.** 70 regras com errado e certo, um verificador que aponta `arquivo:linha` e um gancho que confere
   o código enquanto o agente escreve.
 - **Olho de fora.** Um crítico independente, que não viu o trabalho ser feito, dá nota e veredito.
 
@@ -39,7 +39,7 @@ Lusion). Escrito em português do Brasil; responde na língua de quem pedir.
 | `video` | Roteiro, quadros, vídeo com código (Remotion, HyperFrames) ou IA, som, vinheta de logo |
 | `redes-sociais` | Perfil, pilares, ganchos, carrossel, Reels, Stories, legendas, calendário, anúncios, criativos em PNG |
 | `critica` | Teste com pessoas do público, rubrica do júri (10 eixos), Nielsen, leis de UX, 9 passes de polimento |
-| `auditoria` | Nota de 0 a 100 medida no navegador, detector de cara de IA, verificador automático + 69 regras, achados em `arquivo:linha` |
+| `auditoria` | Nota de 0 a 100 medida no navegador, detector de cara de IA, verificador automático + 70 regras, achados em `arquivo:linha` |
 
 | Agente | Para quê |
 |---|---|

@@ -1,8 +1,8 @@
-# Regras do diretor de design (v1.3.0)
+# Regras do diretor de design (v1.3.1)
 
 > Gerado por `npm run build` a partir de `regras/`. Não edite à mão: edite a regra e rode o build.
 
-69 regras em 12 grupos, por impacto. As marcadas com **[lint]** são conferidas
+70 regras em 12 grupos, por impacto. As marcadas com **[lint]** são conferidas
 automaticamente por `scripts/lint.mjs`; as marcadas com **[detector]**, pelo detector de cara de IA no navegador
 (`scripts/cara-de-ia.mjs`, também dentro de `scripts/nota.mjs`); as outras pedem olho (crítica, teste com o público, navegador).
 
@@ -14,7 +14,7 @@ automaticamente por `scripts/lint.mjs`; as marcadas com **[detector]**, pelo det
 | 2 | Verdade e direitos | CRÍTICO | `verdade-ia-honesta`, `verdade-nada-inventado`, `verdade-referencia-so-ideia`, `verdade-sem-marca-alheia` |
 | 3 | Acessibilidade | CRÍTICO | `a11y-alt`, `a11y-alvo`, `a11y-contraste`, `a11y-foco-visivel`, `a11y-sem-js`, `a11y-semantica`, `a11y-zoom` |
 | 4 | Ideia e direção | ALTO | `ideia-espelho`, `ideia-hipotese`, `ideia-tipo-de-negocio`, `ideia-uma-assinatura`, `ideia-uma-so` |
-| 5 | Contra a cara de IA | ALTO | `ia-borda-lateral`, `ia-brilho-colorido`, `ia-escuro-cinza`, `ia-estrutura-pela-materia`, `ia-faixa-de-numeros`, `ia-fonte-padrao`, `ia-heroi-centralizado`, `ia-imagem-gerada`, `ia-logo-generico`, `ia-passos-123`, `ia-primeira-ideia`, `ia-referencia-nao-adjetivo`, `ia-roxo-padrao`, `ia-segunda-moda`, `ia-selo-acima-do-titulo`, `ia-titulo-em-fragmentos`, `ia-travessao`, `ia-tudo-em-cartao`, `ia-um-gesto-a-mao`, `ia-vidro` |
+| 5 | Contra a cara de IA | ALTO | `ia-borda-lateral`, `ia-brilho-colorido`, `ia-escuro-cinza`, `ia-estrutura-pela-materia`, `ia-faixa-de-numeros`, `ia-fonte-padrao`, `ia-formula-da-casa`, `ia-heroi-centralizado`, `ia-imagem-gerada`, `ia-logo-generico`, `ia-passos-123`, `ia-primeira-ideia`, `ia-referencia-nao-adjetivo`, `ia-roxo-padrao`, `ia-segunda-moda`, `ia-selo-acima-do-titulo`, `ia-titulo-em-fragmentos`, `ia-travessao`, `ia-tudo-em-cartao`, `ia-um-gesto-a-mao`, `ia-vidro` |
 | 6 | Marca e logo | ALTO | `marca-em-contexto`, `marca-pequeno`, `marca-simbolo-com-motivo`, `marca-uma-cor` |
 | 7 | Tipografia | ALTO | `tipo-duas-familias`, `tipo-escala`, `tipo-medida`, `tipo-sem-destaque-reflexo` |
 | 8 | Cor | ALTO | `cor-60-30-10`, `cor-cena-de-uso`, `cor-sem-gradiente-enfeite`, `cor-tokens` |
@@ -625,6 +625,48 @@ font-family: Inter, system-ui, sans-serif;  /* título e corpo */
 ```
 
 Referência: Anthropic, Prompting for frontend aesthetics (out. 2025); Adrian Krebs, Scoring Show HN submissions for AI design patterns (abr. 2026); Boussioux, Zhao e Cho, arXiv 2609.38183 (Playfair 35% e Cormorant 17% dos títulos; Inter 50% do corpo em 73 sites feitos com IA)
+
+## `ia-formula-da-casa` Não repita a sua própria fórmula entre projetos
+
+**Impacto: ALTO**
+
+Quando o mesmo estúdio (ou o mesmo agente) faz várias páginas seguidas, os acertos de uma viram a receita da
+próxima. Cada página sozinha parece boa; lado a lado, são a mesma página com outra cor. Antes de começar um
+projeto novo, faça o **inventário da casa**: liste os gestos das últimas 3 a 6 páginas entregues e proíba
+repetir na nova pelo menos 4 deles. Os mais comuns:
+
+- **Primeira tela:** nome do negócio gigante em cima de uma foto ou objeto grande, ocupando a tela inteira.
+- **Catálogo:** abas com pílula que desliza, sempre o mesmo componente para qualquer conteúdo.
+- **Galeria:** fotos que deslizam com contador "01 / 04" e duas setas redondas.
+- **Fechamento:** balão de mensagem com o texto pronto e botão de enviar.
+- **Detalhes:** horário com "hoje" marcado, nome gigante de novo no rodapé, botão em pílula com contorno no topo.
+- **Ordem:** entrada, catálogo em abas, galeria, lista de "como funciona", endereço e horário, rodapé.
+
+Troque o gesto pelo que o assunto pede: uma loja pode abrir pela própria vitrine (produto e preço na primeira
+tela), uma clínica pela pergunta do paciente, um evento pelo mapa do lugar. Um gesto aprovado pode voltar, mas
+nunca na mesma posição e nunca mais de um por página.
+
+**Por quê:** Quem vê um portfólio compara as páginas entre si. Se todas abrem igual, o cliente conclui que o
+estúdio tem um molde só e que o site dele vai sair do mesmo molde. Variedade de estrutura vende mais do que
+variedade de cor.
+
+**Errado:**
+
+```
+Restaurante, clínica e loja: nome enorme no topo + foto grande + abas com pílula + galeria 01/04 + balão do
+WhatsApp + horário com "hoje".
+```
+
+**Certo:**
+
+```
+Inventário das 3 últimas: nome gigante na entrada, pílula, 01/04, balão.
+Loja nova: abre pela vitrine (produtos e preço na primeira tela), filtro como lista lateral, fotos em grade
+que se abrem no lugar, pedido como recibo impresso. Nenhum dos quatro repete.
+```
+
+Referência: crítica de cliente a três modelos seguidos de um mesmo portfólio (dez. 2026): "o diretor está
+tendo vícios de design".
 
 ## `ia-heroi-centralizado` A primeira tela não é título, frase e dois botões no centro [detector]
 

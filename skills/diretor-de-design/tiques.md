@@ -95,6 +95,14 @@ para 2 ou 3. Mas três coisas voltaram em quase toda rodada, com e sem o diretor
 O remédio não é proibir mais uma frase: é a regra `ia-primeira-ideia`. Gere três versões, descarte a mais
 provável e escolha pelo público.
 
+## A fórmula da casa (entre projetos)
+
+Proibir os vícios de todo mundo não basta: o diretor cria os próprios. Numa série de modelos para o mesmo
+portfólio, três páginas seguidas abriram com o nome do negócio gigante sobre uma foto, usaram abas com pílula,
+galeria "01 / 04" e balão do WhatsApp. Cada uma foi aprovada; juntas, pareciam a mesma página. Antes de cada
+projeto novo, faça o inventário dos gestos das últimas entregas e troque pelo menos 4 (regra
+`ia-formula-da-casa`).
+
 ## Outros tiques (pedem olho)
 
 | Tique | Por que parece barato | No lugar |
@@ -135,7 +143,9 @@ Faça isto em toda página, marca ou peça, nesta ordem:
    pontos. Se não difere, troque decisões até diferir.
 5. **Um gesto à mão.** Nomeie o elemento que só este projeto tem: foto própria, letra desenhada, dado real,
    material do mundo do cliente, imperfeição escolhida (regra `ia-um-gesto-a-mao`).
-6. **Detector antes de mostrar.** Rode `cara-de-ia.mjs` (ou `nota.mjs`). Com 2 sinais ou mais, corrija ou
+6. **Inventário da casa.** Liste os gestos das últimas 3 a 6 entregas (primeira tela, catálogo, galeria,
+   fechamento, ordem) e troque pelo menos 4 nesta (regra `ia-formula-da-casa`).
+7. **Detector antes de mostrar.** Rode `cara-de-ia.mjs` (ou `nota.mjs`). Com 2 sinais ou mais, corrija ou
    registre o motivo antes de mostrar a qualquer pessoa.
 
 ## Palavras proibidas na direção

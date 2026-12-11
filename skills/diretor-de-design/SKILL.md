@@ -3,7 +3,7 @@ name: diretor-de-design
 description: Diretor de design e marketing que age como sócio, como o dono de uma agência de criação - começa pelo público, opina e discute, cria estratégia, marca e logo, sites, movimento, vídeo e posts para Instagram, e critica com a régua de um júri. Use para qualquer trabalho visual ou de marketing - marca, logo, site, landing, posts, criativos, anúncio, estratégia, animação, vídeo, e para perguntas e conselhos de design ("o que faz um logo bom?", "isso está bonito?", "que fonte uso?").
 license: MIT
 metadata:
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Diretor de design
