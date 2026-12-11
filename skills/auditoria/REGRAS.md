@@ -1,8 +1,8 @@
-# Regras do diretor de design (v1.3.1)
+# Regras do diretor de design (v1.4.0)
 
 > Gerado por `npm run build` a partir de `regras/`. Não edite à mão: edite a regra e rode o build.
 
-70 regras em 12 grupos, por impacto. As marcadas com **[lint]** são conferidas
+74 regras em 12 grupos, por impacto. As marcadas com **[lint]** são conferidas
 automaticamente por `scripts/lint.mjs`; as marcadas com **[detector]**, pelo detector de cara de IA no navegador
 (`scripts/cara-de-ia.mjs`, também dentro de `scripts/nota.mjs`); as outras pedem olho (crítica, teste com o público, navegador).
 
@@ -10,15 +10,15 @@ automaticamente por `scripts/lint.mjs`; as marcadas com **[detector]**, pelo det
 
 | # | Grupo | Impacto | Regras |
 |---|---|---|---|
-| 1 | O público decide | CRÍTICO | `publico-linguagem`, `publico-primeiro`, `publico-teste-real`, `publico-tres-gostos` |
+| 1 | O público decide | CRÍTICO | `publico-cena-local`, `publico-linguagem`, `publico-primeiro`, `publico-teste-real`, `publico-tom-pelo-valor`, `publico-tres-gostos` |
 | 2 | Verdade e direitos | CRÍTICO | `verdade-ia-honesta`, `verdade-nada-inventado`, `verdade-referencia-so-ideia`, `verdade-sem-marca-alheia` |
 | 3 | Acessibilidade | CRÍTICO | `a11y-alt`, `a11y-alvo`, `a11y-contraste`, `a11y-foco-visivel`, `a11y-sem-js`, `a11y-semantica`, `a11y-zoom` |
-| 4 | Ideia e direção | ALTO | `ideia-espelho`, `ideia-hipotese`, `ideia-tipo-de-negocio`, `ideia-uma-assinatura`, `ideia-uma-so` |
+| 4 | Ideia e direção | ALTO | `ideia-espelho`, `ideia-hipotese`, `ideia-mecanica-do-negocio`, `ideia-tipo-de-negocio`, `ideia-uma-assinatura`, `ideia-uma-so` |
 | 5 | Contra a cara de IA | ALTO | `ia-borda-lateral`, `ia-brilho-colorido`, `ia-escuro-cinza`, `ia-estrutura-pela-materia`, `ia-faixa-de-numeros`, `ia-fonte-padrao`, `ia-formula-da-casa`, `ia-heroi-centralizado`, `ia-imagem-gerada`, `ia-logo-generico`, `ia-passos-123`, `ia-primeira-ideia`, `ia-referencia-nao-adjetivo`, `ia-roxo-padrao`, `ia-segunda-moda`, `ia-selo-acima-do-titulo`, `ia-titulo-em-fragmentos`, `ia-travessao`, `ia-tudo-em-cartao`, `ia-um-gesto-a-mao`, `ia-vidro` |
 | 6 | Marca e logo | ALTO | `marca-em-contexto`, `marca-pequeno`, `marca-simbolo-com-motivo`, `marca-uma-cor` |
 | 7 | Tipografia | ALTO | `tipo-duas-familias`, `tipo-escala`, `tipo-medida`, `tipo-sem-destaque-reflexo` |
 | 8 | Cor | ALTO | `cor-60-30-10`, `cor-cena-de-uso`, `cor-sem-gradiente-enfeite`, `cor-tokens` |
-| 9 | Layout e estrutura | MÉDIO-ALTO | `layout-numeracao-falsa`, `layout-primeira-tela`, `layout-ritmo`, `layout-sem-cartoes-iguais`, `layout-sem-rolagem-lateral`, `layout-sem-rotulo-acima` |
+| 9 | Layout e estrutura | MÉDIO-ALTO | `layout-foto-na-primeira-tela`, `layout-numeracao-falsa`, `layout-primeira-tela`, `layout-ritmo`, `layout-sem-cartoes-iguais`, `layout-sem-rolagem-lateral`, `layout-sem-rotulo-acima` |
 | 10 | Movimento | MÉDIO | `movimento-interrompivel`, `movimento-reduzido`, `movimento-sem-transition-all`, `movimento-transform-opacity`, `movimento-um-momento` |
 | 11 | Texto de interface | MÉDIO | `texto-botao-diz-acao`, `texto-palavras-vazias` |
 | 12 | Acabamento | BAIXO-MÉDIO | `detalhe-estados`, `detalhe-sem-emoji-icone`, `detalhe-setas`, `detalhe-superficies` |
@@ -28,6 +28,33 @@ automaticamente por `scripts/lint.mjs`; as marcadas com **[detector]**, pelo det
 # 1. O público decide
 
 **Impacto:** CRÍTICO. Beleza é relativa. Quem decide se o design funciona é o público, não o cliente nem o diretor. Errar aqui invalida todo o resto.
+
+## `publico-cena-local` Desenhe para a cena que acontece no lugar, não para a cena bonita em geral
+
+**Impacto: ALTO**
+
+Antes de escolher a direção, descubra o que esse tipo de negócio é **naquela cidade e para aquele público**:
+que eventos lotam, que lojas o público já usa, que páginas e perfis ele segue, como os concorrentes vendem.
+Anote três fatos com fonte (agenda da cidade, plataforma de ingressos, perfis locais). A direção parte deles.
+
+**Por quê:** Um "evento" pode ser festival de música, show em teatro, baile funk ou corrida de rua, e cada um
+tem códigos visuais que o público reconhece em um segundo. Acertar a estética do gênero errado é errar tudo.
+
+**Errado:**
+
+```
+Pedido: "página de evento" numa cidade onde lotam festas de trap e funk.
+Entrega: show de cantor com violão em teatro, com mapa de poltronas.
+```
+
+**Certo:**
+
+```
+Pesquisa: agenda local e plataformas de ingresso mostram trap, funk e eletrônica.
+Entrega: preto, logo cromado de flyer, line-up em stories, lotes com contagem e camarote.
+```
+
+Referência: medição de campo em `pagina/campo.md`; skill `briefing` (retrato do público).
 
 ## `publico-linguagem` Fale a língua do público
 
@@ -94,6 +121,34 @@ Entregar com "3 de 4 pessoas disseram 'confiável'; uma achou o botão pequeno, 
 ```
 
 Referência: Teste de 5 segundos; Nielsen (5 usuários acham a maioria dos problemas)
+
+## `publico-tom-pelo-valor` O tom acompanha o valor e o peso da compra
+
+**Impacto: ALTO**
+
+Compra cara e pensada (imóvel, tratamento de saúde, joia, serviço jurídico ou financeiro) pede página calma,
+clara e séria: muito respiro, uma cor sóbria, letra fina ou grotesca leve, dados em tabela, frases curtas e
+diretas, nenhuma piada. Compra de impulso ou de diversão (festa, comida, tênis, ingresso) aceita cor forte,
+letra pesada, gíria do público e movimento.
+
+**Por quê:** O comprador de alto valor procura sinais de que não vai ser enganado. Brincadeira visual (placa
+que balança, desenho fofo, texto engraçadinho) lê como amadorismo e derruba a confiança. No outro extremo,
+festa séria demais parece cara e chata.
+
+**Errado:**
+
+```
+Imobiliária de alto padrão com placa amarela de "Vende-se" que gira ao tocar e plaquinhas de preço balançando.
+```
+
+**Certo:**
+
+```
+Imobiliária de alto padrão: foto do imóvel em tela cheia, ficha técnica, preço por metro quadrado,
+custo por mês e "visita privada". Festa de trap: preto, logo cromado, line-up em stories e lote acabando.
+```
+
+Referência: medição de campo em `pagina/campo.md`; Cialdini (autoridade); Kahneman (sistema 1 e 2).
 
 ## `publico-tres-gostos` Separe o gosto do público, do cliente e o seu
 
@@ -420,6 +475,34 @@ Apresente cada direção com: em que se apoia (público, referência, princípio
 ```
 
 Referência: Bierut (faixa de opções com raciocínio)
+
+## `ideia-mecanica-do-negocio` A interação principal é a do negócio, não um brinquedo
+
+**Impacto: ALTO**
+
+O gesto mais rico da página é o que o negócio faz de verdade com o cliente: escolher do cardápio e pedir, marcar
+um horário em dias reais, escolher o tamanho, comprar o lote, pedir orçamento a uma pessoa, comparar dois imóveis
+e ver o custo por mês. A assinatura visual pode ser ousada, mas o caminho até a compra tem a forma do balcão,
+do telefone ou da loja.
+
+**Por quê:** Quem chega quer resolver uma coisa. Um jogo no meio do caminho (montar o prato peça por peça,
+girar uma placa para filtrar, escolher poltrona num mapa quando o público vai de pé) atrasa a decisão e faz
+o negócio parecer menos sério. Clientes reprovam a "intenção" mesmo quando a execução é boa.
+
+**Errado:**
+
+```
+Restaurante: o cardápio é uma prancha vazia onde a pessoa arrasta peças para montar o pedido.
+```
+
+**Certo:**
+
+```
+Restaurante: cardápio com foto grande de cada prato, quantidade com + e −, pedido montado numa mensagem.
+Imobiliária: dois imóveis lado a lado, linha por linha, e a soma de parcela, condomínio e IPTU.
+```
+
+Referência: medição de campo em `pagina/campo.md`; Jakob Nielsen (correspondência com o mundo real).
 
 ## `ideia-tipo-de-negocio` O tipo de negócio decide a primeira tela
 
@@ -1270,6 +1353,33 @@ Referência: Design tokens (W3C Design Tokens CG)
 # 9. Layout e estrutura
 
 **Impacto:** MÉDIO-ALTO. A ordem e o espaço decidem o que a pessoa vê primeiro e se ela chega à ação.
+
+## `layout-foto-na-primeira-tela` A primeira tela do celular é, em boa parte, foto do que se vende
+
+**Impacto: ALTO**
+
+Em 390×844, pelo menos 40% da primeira tela é foto ou vídeo real do produto, do serviço acontecendo, das pessoas
+ou do lugar. Vale também o produto recortado grande sobre cor. Desenho, ícone, mapa ilustrado e bloco de texto
+não contam. A nota mede essa parte (item "imagem" da primeira tela).
+
+**Por quê:** O público decide pelo que vê antes de ler. Em 20 páginas medidas num ciclo real, as aprovadas
+tinham mediana de 63% de foto na primeira tela; as reprovadas por "sem emoção" ou "infantil", 37% ou menos.
+Foto concreta também é prova: mostra que o negócio existe.
+
+**Errado:**
+
+```
+Primeira tela com título, busca e uma placa desenhada em CSS. A primeira foto aparece depois de rolar.
+```
+
+**Certo:**
+
+```
+Foto do imóvel em tela cheia com um cartão claro de dados (preço, área, suítes) e a ação.
+Prato em close no escuro, ocupando dois terços da tela, com o nome e o botão do pedido.
+```
+
+Referência: medição de campo em `pagina/campo.md`; teste de 5 segundos.
 
 ## `layout-numeracao-falsa` Sem numeração 01/02/03 sem sequência real [lint]
 

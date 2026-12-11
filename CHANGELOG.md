@@ -1,5 +1,16 @@
 # Mudanças
 
+## 1.4.0 (11/12/2026)
+- **Lições de campo** (`pagina/campo.md`): 20 páginas medidas no navegador (12 aprovadas, 5 reprovadas, uma
+  neutra e dois sites no ar). As aprovadas têm mediana de 63% de foto na primeira tela do celular, cerca de 40
+  palavras, duas famílias de letra e a interação principal igual à ação do negócio; as reprovadas, 37% de foto e
+  mais texto. Tabela de reprovações e a regra que cada uma virou, e a lista "Antes de mostrar".
+- **4 regras novas** (74 regras): `layout-foto-na-primeira-tela`, `ideia-mecanica-do-negocio`,
+  `publico-tom-pelo-valor` e `publico-cena-local`.
+- **Nota mede a foto da primeira tela**: item "imagem" em `nota.mjs` (área de foto, vídeo ou canvas no celular;
+  cheia a partir de 40%).
+- `pagina` e `diretor-de-design` mandam ler `campo.md` no plano e antes de mostrar.
+
 ## 1.3.1 (11/12/2026)
 - **A fórmula da casa.** Regra `ia-formula-da-casa` (70 regras) e passo "Inventário da casa" no processo contra
   a média: antes de um projeto novo, liste os gestos das últimas entregas (primeira tela, catálogo, galeria,

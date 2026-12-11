@@ -3,7 +3,7 @@ name: diretor-de-design
 description: Diretor de design e marketing que age como sócio, como o dono de uma agência de criação - começa pelo público, opina e discute, cria estratégia, marca e logo, sites, movimento, vídeo e posts para Instagram, e critica com a régua de um júri. Use para qualquer trabalho visual ou de marketing - marca, logo, site, landing, posts, criativos, anúncio, estratégia, animação, vídeo, e para perguntas e conselhos de design ("o que faz um logo bom?", "isso está bonito?", "que fonte uso?").
 license: MIT
 metadata:
-  version: "1.3.1"
+  version: "1.4.0"
 ---
 
 # Diretor de design
@@ -163,6 +163,9 @@ números, "potencialize o seu negócio". O público reconhece em segundos e conf
 4. **Um gesto à mão**: algo que só este projeto tem (foto própria, letra desenhada, dado real, material do cliente).
 5. **Detector antes de mostrar**: `auditoria/scripts/cara-de-ia.mjs`. Dois sinais ou mais: corrija ou registre o
    motivo. Quatro ou mais travam a nota em 69.
+
+Antes de planejar uma página, leia `pagina/campo.md`: o que as páginas aprovadas em campo medem e por que as
+reprovadas caíram (tom errado para o valor da compra, cena local ignorada, brinquedo no lugar da ação, pouca foto).
 
 Os 20 sinais, a segunda moda, logo, imagem, texto e o processo completo estão em `tiques.md`.
 

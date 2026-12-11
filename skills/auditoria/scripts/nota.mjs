@@ -120,6 +120,15 @@ function medir() {
     if (b.height && b.top < vh && b.bottom > 0 && visivel(p)) palavrasDobra += n.textContent.trim().split(/\s+/).length;
   }
   const h1Tam = h1 ? parseFloat(getComputedStyle(h1).fontSize) : 0;
+  // quanto da primeira tela é imagem de verdade (foto, vídeo, canvas; desenho pequeno não conta)
+  let areaImg = 0;
+  for (const el of document.querySelectorAll('img,video,canvas,picture>img')) {
+    if (!visivel(el)) continue;
+    const b = el.getBoundingClientRect(); if (b.width * b.height < 4000) continue;
+    const x = Math.max(0, Math.min(b.right, vw) - Math.max(b.left, 0)), y = Math.max(0, Math.min(b.bottom, vh) - Math.max(b.top, 0));
+    areaImg += x * y;
+  }
+  const imagemDobra = Math.min(1, areaImg / (vw * vh));
 
   // celular: rolagem lateral e alvos de toque (link dentro de parágrafo é exceção da WCAG 2.5.8)
   const lateral = document.documentElement.scrollWidth > vw + 1;
@@ -172,7 +181,7 @@ function medir() {
 
   return {
     vw, vh, contraste: { ok: cOk, total: cTotal, semMedida: cSemMedida, ruins: cRuins, h1: h1Contraste },
-    dobra: { h1: h1Dobra, acao: acaoDobra, palavras: palavrasDobra, h1Tam },
+    dobra: { h1: h1Dobra, acao: acaoDobra, palavras: palavrasDobra, h1Tam, imagem: imagemDobra },
     celular: { lateral, vazando, alvos, alvos24, alvos44, pequenos },
     leitura: { corpo, medidas, entrelinhas },
     acesso: { lang, h1s: document.querySelectorAll('h1').length, pulos, imgs: imgs.length, semAlt, campos: campos.length, semRotulo, semNome, acoes: acoes.length, marcos },
@@ -234,6 +243,7 @@ export function avaliar(m) {
   item('primeira-tela', 'titulo-visivel', cel.dobra.h1 ? 1 : 0, 3, cel.dobra.h1 ? 'h1 na primeira tela' : 'sem h1 visível na primeira tela');
   item('primeira-tela', 'acao-visivel', cel.dobra.acao ? 1 : 0, 3, cel.dobra.acao ? 'há um botão na primeira tela' : 'nenhum botão na primeira tela');
   item('primeira-tela', 'palavras', faixaLinear(cel.dobra.palavras, 80, 160), 2, `${cel.dobra.palavras} palavras na primeira tela (até 80)`);
+  if (cel.dobra.imagem != null) item('primeira-tela', 'imagem', faixaLinear(cel.dobra.imagem, 0.4, 0.1), 2, `${Math.round(cel.dobra.imagem * 100)}% da primeira tela é foto ou vídeo (as páginas aprovadas em campo têm 40% ou mais; regra layout-foto-na-primeira-tela)`);
   item('primeira-tela', 'titulo-tamanho', faixaLinear(cel.dobra.h1Tam, 32, 20), 1, `título com ${Math.round(cel.dobra.h1Tam)} px no celular`);
   if (!cel.dobra.acao) travas.push('nenhuma ação na primeira tela do celular');
 
