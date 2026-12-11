@@ -3,7 +3,7 @@ name: pagina
 description: Constrói sites e páginas com direção de arte - escolhe a estrutura pelo tipo de negócio, desenha a primeira tela antes do resto, aplica tokens, tipografia, cor, layout e o piso técnico (celular, acessibilidade, desempenho) e verifica no navegador. Use para criar, refazer ou melhorar site, landing, portfólio, loja ou seção.
 license: MIT
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Página e site
@@ -23,6 +23,8 @@ Escreva em 10 linhas, mostre e só então codifique:
   3 recursos, 1-2-3, depoimentos, 3 planos, FAQ, faixa final.
 - **Gesto à mão**: o elemento que só este projeto tem, e onde ele aparece.
 - Revise o plano contra a ficha da média e os sinais de `diretor-de-design/tiques.md`. Tire um acessório.
+- Confira o plano contra os números de `campo.md` (foto na primeira tela, palavras, famílias de letra, tom pelo
+  valor da compra, interação principal = ação do negócio).
 
 ## 2. Primeira tela primeiro
 
@@ -71,10 +73,12 @@ favicon, imagem de compartilhamento (og:image 1200×630).
 Rode `node scripts/checar.mjs <url>` (nesta skill; precisa do Playwright): prints em 390, 360 e 1440, rolagem lateral,
 erros de console, imagens quebradas, alvos pequenos, foco, título e og:image. Rode também o detector de cara de IA
 (`auditoria/scripts/cara-de-ia.mjs`): com 2 sinais ou mais, corrija ou registre o motivo antes de mostrar.
-Depois **olhe os prints** e chame `critica` e `auditoria`. Corrija tudo que quebrar o piso.
+Passe pela lista "Antes de mostrar" de `campo.md`. Depois **olhe os prints** e chame `critica` e `auditoria`. Corrija tudo que quebrar o piso.
 
 ## Arquivos desta skill
 
 - `estruturas.md`: 20 estruturas de página e qual tipo de negócio pede cada uma; seções por tipo.
 - `scripts/checar.mjs`: a checagem automática do passo 8.
+- `campo.md`: lições de campo de 20 páginas medidas (aprovadas, reprovadas e dois sites no ar): faixas de
+  números, o que as aprovadas têm em comum e a lista "Antes de mostrar".
 - `piso.md`: o piso técnico e de ofício (regras que podem ser verificadas).

@@ -3,7 +3,7 @@ name: auditoria
 description: Auditoria e nota de design de um site ou app - mede a página no navegador e dá nota de 0 a 100 por categoria (primeira tela, celular, contraste, acessibilidade, sistema visual, desempenho, acabamento, cara de IA), roda o verificador de código e devolve achados em arquivo:linha. Use quando pedirem "audita meu site", "dá uma nota", "quão bom está", "confere acessibilidade" ou antes de publicar.
 license: MIT
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
   argument-hint: <arquivo|pasta>
 ---
 
