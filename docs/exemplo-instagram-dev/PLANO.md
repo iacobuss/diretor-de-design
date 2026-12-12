@@ -96,8 +96,9 @@ descoberta (o 4); carrosséis para salvar e enviar.
    por prazo). Resultado em número só se a Quart'z autorizar. Reprovado pelo Tiago: celular girado e cortado no canto da
    capa (agora dois celulares inteiros, retos) e o quadro de logo com amostras de cor (agora o logo sobre a foto
    da loja).
-3. **Preço.** Capa 1.500 / 3.500 / 6.000 → o preço depende do que o site faz, não do número de páginas → uma
-   lâmina por faixa (o texto do site) → valor fechado por escrito, direct com PREÇO.
+3. **Preço (pronto, 12/12).** Capa carmim 1.500 / 3.500 / 6.000 → "O preço segue o que o site faz" → uma
+   lâmina por faixa, com o preço gigante à esquerda e um celular inteiro e reto à direita (Komé, Marfim, Quart'z,
+   com a legenda "modelo" ou "no ar") → "Manda PREÇO no direct", valor por escrito, domínio e código no seu nome.
 4. **Modelos.** Rolagem real em cada modelo, um corte por batida, só o nome do ramo na tela → "nomes fictícios,
    o seu sai com a sua marca".
 5. **Cardápio.** PDF: pinça, demora, sem botão → foto de cada prato e abas → aberto agora e tempo de entrega →
