@@ -136,6 +136,10 @@ do Instagram. Dobre o que trouxe conversa; corte o que só trouxe curtida.
 - **Imagens de apoio** com IA só para cenário e textura, nunca pessoa real, produto que não existe ou logo
   (regras em `estrategia` e `video`). Prefira fotos reais do cliente.
 - **Vídeo** (Reels, vinheta): skill `video`.
+- **Animação de um site em vídeo** (entrada, efeito de código): grave com Playwright em **tempo virtual**
+  (CDP `Emulation.setVirtualTimePolicy`, avançando 1000/30 ms por quadro e tirando um print a cada passo), na
+  largura do celular com `deviceScaleFactor` que dê 1080 px, e junte com `ffmpeg -framerate 30`. A gravação de
+  vídeo comum do navegador sai na resolução da tela e trava. Esconda botões que no post não funcionam.
 - Se o cliente vai editar sozinho, entregue também o sistema em Canva ou Figma.
 
 ## 12. Ética

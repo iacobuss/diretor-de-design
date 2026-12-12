@@ -1,7 +1,8 @@
 # Exemplo: Instagram de um dev freelancer, do zero (caso real)
 
 Planejamento feito pelo diretor (skill `redes-sociais`) para a conta de dev do Tiago Duarte, que estava zerada.
-Base: o portfólio (tiago-dev.online) e o site da Segunda Porta. Nada foi publicado: publicação só pela API
+Base: o portfólio (tiago-dev.online) e o site da Segunda Porta (só como referência de texto; a conta da
+Segunda Porta fica para depois, decisão de 11/12). Nada foi publicado: publicação só pela API
 oficial da Meta e só com o "pode postar" dele.
 
 Prévia visual (perfil, ícones e grade): https://claude.ai/artifact/QNfcXvMjHrTq8V7FSXPhsC
@@ -41,8 +42,8 @@ fora do repositório.
 ## 3. Perfil
 
 - **Nome (busca):** `Tiago Duarte | Sites e lojas` (28 de 30).
-- **@:** recomendado `@tiagoduarte.dev`; reservas `@tiagodev.online`, `@tiago.duarte.dev`. Disponibilidade:
-  `[A CONFERIR no app]`.
+- **@:** `@thiagodev.online` (escolha do Tiago, 11/12). O site é `tiago-dev.online`, sem "h": cuidado ao
+  divulgar os dois juntos.
 - **Bio (137 caracteres):**
   ```
   Sites, lojas virtuais, apps e marcas.
@@ -60,13 +61,13 @@ fora do repositório.
 |---|---|---|
 | A. Rosto recortado no carmim | Rosto reconhecível, cor que separa no feed | **Recomendada**: serviço pessoal pede rosto |
 | B. Retrato em caracteres (eco da entrada do site) | Vira textura; ninguém reconhece | Boa como capa de Reels, fraca como foto |
-| C. Monograma TD no verde, traço carmim | Legível, mas sem rosto | Serve melhor a uma marca de empresa |
+| C. Monograma TD no verde, traço carmim | Legível, mas sem rosto | Perfil pessoal de serviço vende pelo rosto |
 
 ## 4. Os 9 primeiros posts (ordem de publicação)
 
 | # | Formato | Pilar | Gancho (capa) | Ação |
 |---|---|---|---|---|
-| 1 | Reels 12–15 s | Quem faz | Eu crio o site do seu negócio. | WhatsApp do perfil |
+| 1 | Carrossel 6 (2 vídeos) | Quem faz | A entrada do portfólio (TIAGO / DUARTE) | WhatsApp do perfil |
 | 2 | Carrossel 7 | Trabalho | Do balcão da joalheria para o celular. | Direct com LOJA |
 | 3 | Carrossel 6 | Oferta | Quanto custa um site, sem rodeio. | Direct com PREÇO |
 | 4 | Reels 15–20 s | Trabalho | Seis negócios. Doze sites. Nenhum igual. | Comentar o ramo |
@@ -76,14 +77,16 @@ fora do repositório.
 | 8 | Imagem única | Opinião | Domínio e código no seu nome. | Enviar |
 | 9 | Carrossel 6 | Quem faz e dúvidas | Preciso entender de tecnologia? Não. | Direct |
 
-Mistura: 3 de trabalho, 2 de quem faz, 1 de oferta, 1 de dica, 1 de processo, 1 de opinião. Dois Reels para
-descoberta; carrosséis para salvar e enviar.
+Mistura: 3 de trabalho, 2 de quem faz, 1 de oferta, 1 de dica, 1 de processo, 1 de opinião. Um Reels para
+descoberta (o 4); carrosséis para salvar e enviar.
 
 ### Roteiros (resumo; legenda começa por uma linha diferente da capa)
 
-1. **Reels.** A entrada do site gravada (o código monta a foto, TIAGO atrás, DUARTE na frente) → corte seco para
-   três telas reais (Quart'z, Komé, Tese3) → tiago-dev.online. Legenda: "Prazer, Tiago Duarte. Desenho e programo
-   sites, lojas virtuais, apps e marcas."
+1. **Apresentação (carrossel com vídeos, pedido do Tiago).** Vídeo de 10 s da entrada do portfólio (o código
+   monta a foto do aquário entre TIAGO e DUARTE; gravado do site com tempo virtual, botão de WhatsApp escondido
+   porque no post ele não funcionaria) → foto do aquário, "Prazer, Tiago." → Sites. Lojas virtuais. Apps. Marcas.
+   → vídeo de 12 s com telas reais no celular (Quart'z, Komé, Marfim, Corvo) → foto de óculos, "Sem agência no
+   meio." → "Me conta a ideia." A apresentação por escrito vai na legenda. Fotos 2 e 5 podem virar fotos novas.
 2. **Quart'z.** Capa com a tela da loja → vendia só no balcão do shopping → marca → loja com Pix e cartão →
    painel de pedidos → resultado `[A PREENCHER, só com dado autorizado]` → direct com LOJA.
 3. **Preço.** Capa 1.500 / 3.500 / 6.000 → o preço depende do que o site faz, não do número de páginas → uma
@@ -108,7 +111,7 @@ No perfil o mais novo fica no topo à esquerda: o post 9 abre a grade e o 1 fech
 ```
  9 papel + retrato  | 8 carmim, só texto | 7 mata-2 + tela
  6 papel + terminal | 5 mata + tela      | 4 papel + 3 telas
- 3 carmim, números  | 2 papel + tela     | 1 mata, retrato em caracteres
+ 3 carmim, números  | 2 papel + tela     | 1 mata, entrada do portfólio
 ```
 
 - Carmim em 2 de 9, nunca lado a lado. Nenhuma linha ou coluna com três fundos iguais.
@@ -126,6 +129,5 @@ No perfil o mais novo fica no topo à esquerda: o post 9 abre a grade e o 1 fech
 
 1. O Tiago aprova perfil, foto e ganchos (portão).
 2. Roteiro lâmina a lâmina dos posts aprovados e render com checagem de estouro e contraste.
-3. Quando a Segunda Porta tiver o @ dela, um post em colaboração (as duas contas assinam).
-4. Fase 2 (só se ele pedir): publicação pela API oficial da Meta, com conta profissional, mídia em URL pública e
+3. Fase 2 (só se ele pedir): publicação pela API oficial da Meta, com conta profissional, mídia em URL pública e
    um "pode postar" dele no texto final.

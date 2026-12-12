@@ -6,6 +6,7 @@
   máximo 2 de 9, foto do perfil conferida a 44 px, identidade do site no perfil).
 - **Caso real** `docs/exemplo-instagram-dev/`: perfil, bio, 3 opções de foto, os 9 primeiros posts (gancho,
   pilar, formato, ordem, roteiro), a grade 3×3 e as capas em HTML 1080×1350 com `kit.css`.
+- Como gravar a animação de um site em vídeo 1080×1350 (tempo virtual do navegador + ffmpeg).
 
 ## 1.4.0 (11/12/2026)
 - **Lições de campo** (`pagina/campo.md`): 20 páginas medidas no navegador (12 aprovadas, 5 reprovadas, uma
