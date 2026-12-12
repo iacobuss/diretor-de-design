@@ -15,7 +15,8 @@ Prévia visual (perfil, ícones e grade): https://claude.ai/artifact/QNfcXvMjHrT
   **Secundário:** recrutador e quem contrata dev.
 - **Ação do perfil:** conversa no WhatsApp (pelo link) ou no direct.
 - **O que vende:** sites, lojas virtuais, apps e marcas. Página a partir de R$ 1.500, site completo a partir de
-  R$ 3.500, loja ou sistema a partir de R$ 6.000 (os mesmos preços do site).
+  R$ 3.500, loja ou sistema a partir de R$ 6.000 (preços do site; no Instagram, desde 12/12: landing page
+  R$ 999,90, site completo a partir de R$ 1.999,90, loja ou sistema a partir de R$ 2.999,90).
 - **Provas reais:** Quart'z (joalheria, loja com pagamento e painel), Tese3 (plataforma gratuita de educação
   financeira) e os modelos de site (6 ramos, 2 versões cada; nomes fictícios, como o Komé).
 - **O que não fazer:** vender por rapidez ou prazo curto, limitar o público a uma cidade, inventar número ou
@@ -96,10 +97,11 @@ descoberta (o 4); carrosséis para salvar e enviar.
    por prazo). Resultado em número só se a Quart'z autorizar. Reprovado pelo Tiago: celular girado e cortado no canto da
    capa (agora dois celulares inteiros, retos) e o quadro de logo com amostras de cor (agora o logo sobre a foto
    da loja).
-3. **Preço (pronto, 12/12).** Capa em papel, "Quanto custa um site?", três celulares inteiros com o preço
-   embaixo (a capa carmim com números gigantes foi reprovada: "muito agressiva") → "O preço segue o que o site faz" → uma
-   lâmina por faixa, com o preço gigante à esquerda e um celular inteiro e reto à direita (Komé, Tese3, Quart'z,
-   com a legenda "modelo" ou "no ar") → "Manda PREÇO no direct", valor por escrito, domínio e código no seu nome.
+3. **Preço (pronto, 12/12).** Capa verde-escura em tabela (Landing page por R$ 999,90; Site completo a partir
+   de R$ 1.999,90; Loja ou sistema a partir de R$ 2.999,90), escolhida entre duas. Reprovadas antes: capa carmim
+   com números gigantes ("muito agressiva") e três celulares pequenos com preço ("feia"). → "O preço segue o que
+   o site faz" → uma lâmina por faixa, preço grande à esquerda e celular inteiro e reto à direita (Komé, Tese3,
+   Quart'z) → "Manda PREÇO no direct". Preços novos do Tiago em 12/12 (o site ainda mostra os antigos).
 4. **Modelos.** Rolagem real em cada modelo, um corte por batida, só o nome do ramo na tela → "nomes fictícios,
    o seu sai com a sua marca".
 5. **Cardápio.** PDF: pinça, demora, sem botão → foto de cada prato e abas → aberto agora e tempo de entrega →
