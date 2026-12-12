@@ -71,7 +71,7 @@ fora do repositório.
 | 1 | Carrossel 6 (2 vídeos) | Quem faz | A entrada do portfólio (TIAGO / DUARTE) | WhatsApp do perfil |
 | 2 | Carrossel 7 | Trabalho | Do balcão da joalheria para o celular. | Direct com LOJA |
 | 3 | Carrossel 6 | Oferta | Quanto custa um site, sem rodeio. | Direct com PREÇO |
-| 4 | Reels 15–20 s | Trabalho | Seis negócios. Doze sites. Nenhum igual. | Comentar o ramo |
+| 4 | Reels 23 s | Trabalho | Seis negócios. Nenhum site igual. | Comentar o ramo |
 | 5 | Carrossel 6 | Dica | Cardápio em PDF espanta quem tem fome. | Enviar |
 | 6 | Carrossel 5 | Processo | Seu site tem que acabar numa conversa. | Salvar |
 | 7 | Carrossel 6 | Trabalho | Finanças ensinadas com jogo. | Salvar |
@@ -102,8 +102,12 @@ descoberta (o 4); carrosséis para salvar e enviar.
    com números gigantes ("muito agressiva") e três celulares pequenos com preço ("feia"). → "O preço segue o que
    o site faz" → uma lâmina por faixa, preço grande à esquerda e celular inteiro e reto à direita (Komé, Tese3,
    Quart'z) → "Manda PREÇO no direct". Preços novos do Tiago em 12/12 (o site ainda mostra os antigos).
-4. **Modelos.** Rolagem real em cada modelo, um corte por batida, só o nome do ramo na tela → "nomes fictícios,
-   o seu sai com a sua marca".
+4. **Modelos (pronto, 12/12).** Reels 9:16 de 23 s: abertura "Seis negócios. Nenhum site igual." → seis
+   rolagens reais no celular (Komé, Marfim, Arara, Corvo, Noite de Verão, Mirante), cada uma com o ramo e
+   "0N/06" numa faixa verde-escura EM CIMA da tela, nunca por cima do texto do site (a primeira prova, com o
+   rótulo sobre a tela, cobria o nome do negócio) → "Nomes fictícios. O seu sai com a sua marca." + "Comenta o
+   seu ramo". Capa com dois celulares retos (Marfim e Corvo; o Komé fica para a capa do post 5). Legenda conta
+   o que cada negócio precisa que o site faça, não lista recursos.
 5. **Cardápio.** PDF: pinça, demora, sem botão → foto de cada prato e abas → aberto agora e tempo de entrega →
    pedido no WhatsApp sem taxa de aplicativo → "manda para o dono do restaurante que você mais pede".
 6. **Conversa.** O visitante gosta e sai → um botão só, sempre à vista → a mensagem já vai escrita → salvar.
