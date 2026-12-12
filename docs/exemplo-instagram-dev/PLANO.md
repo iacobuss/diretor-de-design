@@ -82,7 +82,7 @@ descoberta (o 4); carrosséis para salvar e enviar.
 
 ### Roteiros (resumo; legenda começa por uma linha diferente da capa)
 
-1. **Apresentação (carrossel com vídeos, pedido do Tiago).** Vídeo de 10 s da entrada do portfólio (o código
+1. **Apresentação (carrossel com vídeos, pedido do Tiago).** Vídeo de 6 s da entrada do portfólio (só a montagem: o trecho em que o site desmonta a foto foi cortado) (o código
    monta a foto do aquário entre TIAGO e DUARTE; gravado do site com tempo virtual, botão de WhatsApp escondido
    porque no post ele não funcionaria) → foto do aquário, "Prazer, Tiago." → Sites. Lojas virtuais. Apps. Marcas.
    → vídeo de 12 s com telas reais no celular (Quart'z, Komé, Marfim, Corvo) → foto de óculos, "Sem agência no
