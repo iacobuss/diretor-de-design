@@ -100,7 +100,7 @@ node skills/redes-sociais/scripts/render-criativos.mjs posts.html out/  # cada [
 ## Para quem contribui
 
 Leia `AGENTS.md` (estrutura e convenções), `CONTRIBUTING.md` e rode `npm run check` antes de enviar.
-A pesquisa que fundamenta tudo está em `docs/pesquisa/`, com fontes; um caso completo em `docs/exemplo-padaria/`.
+A pesquisa que fundamenta tudo está em `docs/pesquisa/`, com fontes; um caso completo em `docs/exemplo-padaria/` e um de Instagram do zero em `docs/exemplo-instagram-dev/`.
 As avaliações de comportamento estão em `evals/` e rodam com `claude plugin eval .`.
 
 ## Licença e créditos
