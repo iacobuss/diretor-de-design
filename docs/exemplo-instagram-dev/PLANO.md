@@ -85,8 +85,10 @@ descoberta (o 4); carrosséis para salvar e enviar.
 1. **Apresentação (carrossel com vídeos, pedido do Tiago).** Vídeo de 6 s da entrada do portfólio (só a montagem: o trecho em que o site desmonta a foto foi cortado) (o código
    monta a foto do aquário entre TIAGO e DUARTE; gravado do site com tempo virtual, botão de WhatsApp escondido
    porque no post ele não funcionaria) → foto do aquário, "Prazer, Tiago." → Sites. Lojas virtuais. Apps. Marcas.
-   → vídeo de 12 s com telas reais no celular (Quart'z, Komé, Marfim, Corvo) → foto de óculos, "Sem agência no
-   meio." → "Me conta a ideia." A apresentação por escrito vai na legenda. Fotos 2 e 5 podem virar fotos novas.
+   → vídeo de 12 s com telas reais no celular (Quart'z, Komé, Marfim, Corvo) → foto do Templo (jardim, céu azul), "Sem agência no
+   meio." → "Me conta a ideia." A apresentação por escrito vai na legenda, que abre com uma pergunta ao dono ("Seu negócio é bom no
+   balcão. E no celular?") em vez de narrar o carrossel. Reprovado pelo Tiago: a foto de óculos e braços
+   cruzados ("muito feia") e a primeira legenda, que listava o que havia nas lâminas.
 2. **Quart'z.** Capa com a tela da loja → vendia só no balcão do shopping → marca → loja com Pix e cartão →
    painel de pedidos → resultado `[A PREENCHER, só com dado autorizado]` → direct com LOJA.
 3. **Preço.** Capa 1.500 / 3.500 / 6.000 → o preço depende do que o site faz, não do número de páginas → uma
