@@ -96,8 +96,9 @@ descoberta (o 4); carrosséis para salvar e enviar.
    por prazo). Resultado em número só se a Quart'z autorizar. Reprovado pelo Tiago: celular girado e cortado no canto da
    capa (agora dois celulares inteiros, retos) e o quadro de logo com amostras de cor (agora o logo sobre a foto
    da loja).
-3. **Preço (pronto, 12/12).** Capa carmim 1.500 / 3.500 / 6.000 → "O preço segue o que o site faz" → uma
-   lâmina por faixa, com o preço gigante à esquerda e um celular inteiro e reto à direita (Komé, Marfim, Quart'z,
+3. **Preço (pronto, 12/12).** Capa em papel, "Quanto custa um site?", três celulares inteiros com o preço
+   embaixo (a capa carmim com números gigantes foi reprovada: "muito agressiva") → "O preço segue o que o site faz" → uma
+   lâmina por faixa, com o preço gigante à esquerda e um celular inteiro e reto à direita (Komé, Tese3, Quart'z,
    com a legenda "modelo" ou "no ar") → "Manda PREÇO no direct", valor por escrito, domínio e código no seu nome.
 4. **Modelos.** Rolagem real em cada modelo, um corte por batida, só o nome do ramo na tela → "nomes fictícios,
    o seu sai com a sua marca".
