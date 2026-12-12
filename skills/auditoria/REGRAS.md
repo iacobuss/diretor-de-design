@@ -1,4 +1,4 @@
-# Regras do diretor de design (v1.4.0)
+# Regras do diretor de design (v1.5.0)
 
 > Gerado por `npm run build` a partir de `regras/`. Não edite à mão: edite a regra e rode o build.
 

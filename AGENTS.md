@@ -25,6 +25,7 @@ tests/                    testes (node --test) e páginas de exemplo
 evals/<caso>/              avaliações no formato do `claude plugin eval` (prompt.md + graders/)
 docs/pesquisa/            a pesquisa que fundamenta tudo, com fontes
 docs/exemplo-padaria/     um caso de ponta a ponta
+docs/exemplo-instagram-dev/ Instagram do zero: perfil, 9 primeiros posts e grade (caso real)
 ```
 
 ## Convenções

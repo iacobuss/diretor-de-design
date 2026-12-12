@@ -1,0 +1,27 @@
+/* Kit do Instagram do Tiago — tema do site (dez/2026): mata, papel, carmim, folha.
+   Uma cor de marca (carmim). Fontes do site: Anybody (títulos), Public Sans (texto), IBM Plex Mono (código). */
+@import url('https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,500..900&family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:wght@400;600;800&display=swap');
+:root{
+  --mata:#0B2A1E; --mata-2:#123829; --papel:#EFECE4; --carmim:#D92B3A; --folha:#CFF5B8; --apoio:#4F6457; --linha:#DCD7CB;
+  --t-gigante:300px; --t-capa:150px; --t-titulo:112px; --t-corpo:46px; --t-mini:34px;
+  --margem:80px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;background:#000}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--fg);font-family:'Public Sans',sans-serif;-webkit-font-smoothing:antialiased}
+.tema-mata{--bg:var(--mata);--fg:var(--papel);--acento:var(--folha)}
+.tema-mata2{--bg:var(--mata-2);--fg:var(--papel);--acento:var(--folha)}
+.tema-papel{--bg:var(--papel);--fg:var(--mata);--acento:var(--carmim)}
+.tema-carmim{--bg:var(--carmim);--fg:#fff;--acento:var(--mata)}
+.conteudo{position:absolute;inset:var(--margem);display:flex;flex-direction:column}
+.titulo{font-family:Anybody;font-weight:900;font-variation-settings:"wdth" 58;font-size:var(--t-titulo);line-height:.9;letter-spacing:-.01em;text-transform:uppercase}
+.capa{font-size:var(--t-capa)}
+.gigante{font-family:Anybody;font-weight:900;font-variation-settings:"wdth" 55;font-size:var(--t-gigante);line-height:.8;text-transform:uppercase}
+.corpo{font-size:var(--t-corpo);line-height:1.25;max-width:860px}
+.mono{font-family:'IBM Plex Mono',monospace}
+/* continuidade: assinatura com o traço do "CRIAR" do site, sempre no mesmo canto */
+.assina{position:absolute;left:var(--margem);bottom:64px;font:600 var(--t-mini)/1 'IBM Plex Mono',monospace;letter-spacing:.02em}
+.assina::after{content:"";display:block;width:96px;height:8px;background:var(--acento);margin-top:14px}
+.tema-papel .assina::after{background:var(--carmim)}
+.cel{border-radius:44px;overflow:hidden;box-shadow:0 0 0 10px #0d0d0d,0 30px 60px rgba(0,0,0,.35);background:#000}
+.cel img{display:block;width:100%}
