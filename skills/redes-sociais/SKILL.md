@@ -3,7 +3,7 @@ name: redes-sociais
 description: Instagram e redes sociais com direção de arte e foco em venda - perfil, pilares de conteúdo, calendário, ganchos, posts, carrosséis, Reels, Stories, legendas e anúncios, e produção dos criativos em PNG com um sistema visual da marca. Use para criar posts, criativos, carrossel, Reels, plano de conteúdo, bio ou anúncio no Instagram, TikTok ou LinkedIn.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Redes sociais (Instagram primeiro)
@@ -30,6 +30,22 @@ quanto tempo o cliente tem para produzir (fotos, vídeos, Stories). O plano cabe
 - **Foto**: rosto (marca pessoal, serviço) ou sinal legível em 110 px (marca, loja).
 - **Destaques** com capas do sistema visual: Serviços/Cardápio, Trabalhos, Depoimentos, Como funciona, Preços/Dúvidas, Onde fica.
 - **3 posts fixados**: quem sou/o que faço, a melhor prova, a oferta.
+
+### Conta zerada: os 9 primeiros posts
+
+Quem chega a um perfil novo decide pela grade, não por um post. Planeje os 9 primeiros juntos:
+- **Publique 3 antes de divulgar** (quem sou, a melhor prova, a oferta) e fixe os três.
+- **Ordem invertida**: o mais novo fica no topo à esquerda. Desenhe a grade como ela aparece (o post 9 abre, o 1
+  fecha embaixo à direita) e confira o recorte 3:4 do perfil.
+- **Matriz de fundos** antes das capas: a cor de marca em no máximo 2 de 9, nunca lado a lado; nenhuma linha ou
+  coluna com três fundos iguais; a mesma tela ou foto nunca duas vezes.
+- **Mistura de pilares e formatos**: pelo menos 3 de prova, 1 de oferta com preço quando o cliente já mostra
+  preço, 2 Reels para descoberta. Cada post com uma ação diferente (direct, salvar, enviar, comentar).
+- **Foto do perfil em 3 opções**, cada uma conferida a 44 px (tamanho do feed). Arte que vira textura nesse
+  tamanho (retrato em caracteres, logo detalhado) serve para capa, não para foto.
+- **Identidade do site**, não uma nova: quem vem do Instagram tem de reconhecer a marca ao abrir o link.
+
+Caso real completo: `docs/exemplo-instagram-dev/PLANO.md`.
 
 ## 3. Pilares de conteúdo (3 a 5)
 
@@ -120,6 +136,10 @@ do Instagram. Dobre o que trouxe conversa; corte o que só trouxe curtida.
 - **Imagens de apoio** com IA só para cenário e textura, nunca pessoa real, produto que não existe ou logo
   (regras em `estrategia` e `video`). Prefira fotos reais do cliente.
 - **Vídeo** (Reels, vinheta): skill `video`.
+- **Animação de um site em vídeo** (entrada, efeito de código): grave com Playwright em **tempo virtual**
+  (CDP `Emulation.setVirtualTimePolicy`, avançando 1000/30 ms por quadro e tirando um print a cada passo), na
+  largura do celular com `deviceScaleFactor` que dê 1080 px, e junte com `ffmpeg -framerate 30`. A gravação de
+  vídeo comum do navegador sai na resolução da tela e trava. Esconda botões que no post não funcionam.
 - Se o cliente vai editar sozinho, entregue também o sistema em Canva ou Figma.
 
 ## 12. Ética
