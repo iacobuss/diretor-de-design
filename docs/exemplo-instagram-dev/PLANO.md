@@ -89,8 +89,11 @@ descoberta (o 4); carrosséis para salvar e enviar.
    meio." → "Me conta a ideia." A apresentação por escrito vai na legenda, que abre com uma pergunta ao dono ("Seu negócio é bom no
    balcão. E no celular?") em vez de narrar o carrossel. Reprovado pelo Tiago: a foto de óculos e braços
    cruzados ("muito feia") e a primeira legenda, que listava o que havia nas lâminas.
-2. **Quart'z.** Capa com a tela da loja → vendia só no balcão do shopping → marca → loja com Pix e cartão →
-   painel de pedidos → resultado `[A PREENCHER, só com dado autorizado]` → direct com LOJA.
+2. **Quart'z (pronto, 12/12).** Capa com a tela da loja → vitrine do shopping, "Uma loja de shopping" (quem
+   visitava Foz só comprava depois pelo direct) → a marca (logo e 4 cores da loja) → vídeo de 8 s com a loja no
+   celular (entrada, coleções, peça, guia das pedras) → Pix, cartão, frete por CEP e 12 e-mails → painel do dono
+   (dados de teste, marcado na lâmina) → "Tem loja física?" + direct com LOJA. Sem "23 dias" (regra: não vender
+   por prazo). Resultado em número só se a Quart'z autorizar.
 3. **Preço.** Capa 1.500 / 3.500 / 6.000 → o preço depende do que o site faz, não do número de páginas → uma
    lâmina por faixa (o texto do site) → valor fechado por escrito, direct com PREÇO.
 4. **Modelos.** Rolagem real em cada modelo, um corte por batida, só o nome do ramo na tela → "nomes fictícios,
